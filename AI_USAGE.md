@@ -8,16 +8,17 @@ ChatGPT
 
 ChatGPT was used to understand SEO concepts, interpret assignment requirements, explore architecture options and generate initial source code.
 
-AI assistance has been used for:
+AI assistance includes:
 
 - Project structure and dependency selection.
-- Express server configuration.
-- Reusable API utilities.
-- Centralized error handling.
+- API utilities and centralized error handling.
 - URL validation and normalization.
-- Crawler configuration.
-- Identifying security concerns and potential edge cases.
-- Preparing initial project documentation.
+- BFS crawler implementation.
+- HTTP response caching and redirect handling.
+- robots.txt handling.
+- Broken and unverified link classification.
+- Security considerations and resource limits.
+- Initial documentation.
 
 The generated code requires review and testing before it can be considered reliable.
 
@@ -37,4 +38,6 @@ Pending independent implementation or verification of a project component.
 
 ## Improvements With One Additional Day
 
-To be finalized after completing and testing the application.
+Potential improvements include browser-rendered crawling, stronger crawl isolation and more accurate coverage measurement.
+
+These will be evaluated after completing the application.

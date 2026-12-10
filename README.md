@@ -22,13 +22,15 @@ The application accepts a website URL, crawls its internal pages, evaluates five
 - Express.js
 - Axios
 - Cheerio
+- robots-parser
+- ipaddr.js
 - Gemini API
 - HTML, CSS and JavaScript
 - Jest and Supertest
 
 ## Installation
 
-Install project dependencies:
+Install dependencies:
 
 ```bash
 npm install
@@ -59,13 +61,40 @@ Checks whether the backend is running.
 
 ## Architecture
 
-The application follows a modular architecture that separates controllers, routes, services, metrics, configuration, middleware and reusable utilities.
+The application separates controllers, routes, services, metrics, configuration, middleware and reusable utilities.
 
 ApiError, ApiResponse and asyncHandler provide consistent API responses and centralized error handling.
 
-The crawler will use breadth-first search to discover internal website pages.
+The website crawler uses breadth-first search to discover internal links and prioritize pages closer to the starting page.
 
-SEO metrics and scores will be calculated using deterministic programming logic. The LLM will only generate recommendations based on the calculated results.
+SEO metrics and scores will be calculated programmatically. The LLM will only generate recommendations based on the calculated results.
+
+## Crawler Features
+
+- Breadth-first website traversal.
+- Same-origin crawling.
+- URL normalization and duplicate prevention.
+- Response caching.
+- HTTP redirect handling.
+- robots.txt handling.
+- Private IP address validation.
+- Broken and unverified link classification.
+- Tracking source pages for broken links.
+- Configurable crawling limits.
+- Crawl coverage and execution statistics.
+
+## Crawler Configuration
+
+| Setting                     | Value            |
+| --------------------------- | ---------------- |
+| Maximum HTML pages          | 30               |
+| Maximum depth               | 3                |
+| Maximum HTTP requests       | 200              |
+| Request timeout             | 8 seconds        |
+| Request delay               | 300 milliseconds |
+| Maximum redirects           | 5                |
+| Maximum response size       | 2 MB             |
+| Target crawl duration limit | 120 seconds      |
 
 ## Development Status
 
@@ -77,8 +106,9 @@ SEO metrics and scores will be calculated using deterministic programming logic.
 - [x] URL validation
 - [x] URL normalization
 - [x] Crawler configuration
-- [ ] Website crawler
-- [ ] SEO metrics
+- [x] Website crawler
+- [x] Broken link detection
+- [ ] Remaining SEO metrics
 - [ ] SEO scoring
 - [ ] AI integration
 - [ ] Frontend interface
@@ -86,4 +116,10 @@ SEO metrics and scores will be calculated using deterministic programming logic.
 
 ## Current Limitations
 
-The application is under development. Website crawling, SEO analysis and AI recommendations are not yet implemented.
+- Only static HTML is analyzed.
+- Crawling is restricted to the selected website origin.
+- Crawl coverage represents audited pages relative to discovered URLs, not the complete website.
+- Network failures are reported as unverified rather than broken.
+- The initial URL is fetched to establish the final website origin before checking robots.txt.
+- DNS resolution may extend execution beyond the target crawl duration.
+- SEO scoring and AI recommendations are not yet implemented.
