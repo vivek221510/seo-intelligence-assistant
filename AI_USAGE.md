@@ -2,44 +2,49 @@
 
 ## Tools Used
 
-- ChatGPT: Architecture planning, implementation assistance,
-  debugging, test generation and documentation.
-- Gemini: Generating marketing recommendations from
-  structured crawler evidence.
+- ChatGPT: Development, debugging, testing and documentation assistance.
+- OpenRouter: SEO recommendation generation.
+
+## AI-Assisted Development
+
+AI assisted with application architecture, crawler implementation, metric analyzers, API development, frontend and automated tests.
+
+The application uses deterministic scoring. OpenRouter interprets collected evidence and generates actionable recommendations.
 
 ## AI Mistakes and Corrections
 
-### 1. Unavailable Gemini Model
+### 1. Unavailable Model
 
-ChatGPT initially suggested gemini-2.5-flash.
-The API returned a 404 error because the model was unavailable
-to new users.
+ChatGPT initially recommended a Gemini model that returned a 404 error.
 
-The error was identified through server logs and resolved
-by switching to gemini-3.5-flash-lite.
+API testing identified the compatibility issue. A supported model was selected, and the application was later migrated to OpenRouter due to service availability problems.
 
-### 2. Imprecise Heading Recommendation
+### 2. Reasoning Configuration
 
-An AI recommendation suggested correcting primary headings
-to H1 elements. However, the crawler evidence showed that
-many affected pages already contained an H1.
+ChatGPT suggested explicitly disabling reasoning during OpenRouter integration.
 
-The actual flagged issue was heading order, demonstrating
-the need to verify AI recommendations against audit evidence.
+Testing showed that recommendations worked when the model's default reasoning behavior was preserved. The explicit reasoning parameter was removed.
 
 ## Verification
 
-- Tested the application through the browser.
-- Executed 46 automated tests successfully.
-- Performed a real website audit on Plausible Analytics.
-- Reviewed the generated JSON evidence.
+- Automated tests
+- Browser testing
+- Real-world website auditing
+- Independent API connectivity testing
+- Review of generated recommendations
 
 ## Independent Work
 
-[Describe one part you personally implemented or verified
-without AI assistance.]
+My primary contribution was guiding the project's development, making engineering decisions and critically evaluating AI-generated solutions rather than accepting them blindly.
+
+I guided the backend architecture, prioritized maintainability and reliability, and made implementation decisions based on project requirements and practical limitations.
+
+I independently tested different website URLs, examined API responses and verified application behavior. During OpenRouter integration, I identified that preserving the model's default reasoning behavior produced successful responses.
+
+I also evaluated the application's performance, reviewed audit findings and ran automated tests to verify functionality.
+
+Throughout the project, I used AI as a development assistant while retaining ownership of the project direction, decision-making, problem-solving and final verification.
 
 ## With One More Day
 
-I would improve page classification, add controlled crawler
-integration tests and strengthen AI evidence validation.
+I would improve crawl coverage, page classification, repeated issue grouping and AI response validation.

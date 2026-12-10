@@ -1,56 +1,53 @@
 # AI Marketing Intelligence Assistant
 
-A website SEO auditing tool that analyzes technical SEO metrics,
-calculates a weighted score, and generates prioritized marketing
-recommendations using Gemini AI.
+An SEO auditing application that analyzes websites, calculates evidence-based SEO scores and generates prioritized marketing recommendations using OpenRouter.
 
 ## Features
 
-- Breadth-first website crawling
+- Automated website crawling
 - Five measurable SEO metrics
 - Deterministic weighted scoring
-- Page-level audit evidence
-- AI-generated 7-day action plan
-- Responsive dashboard and JSON report export
-- URL validation and centralized error handling
+- AI-generated weekly action plan
+- URL validation and private IP restrictions
+- Downloadable JSON reports
+- Responsive dashboard
+- Graceful AI failure handling
 
-## Tech Stack
+## Technology Stack
 
-- Backend: Node.js, Express.js
-- Crawling: Axios, Cheerio, robots-parser
-- AI: Google Gemini
-- Frontend: HTML, CSS, JavaScript
-- Testing: Jest, Supertest
+Node.js, Express.js, Axios, Cheerio, OpenRouter API, HTML, CSS, JavaScript, Jest and Supertest.
 
 ## Setup
 
-Install dependencies:
+1. Install dependencies: `npm install`
+2. Create `.env` using `.env.example`.
+3. Configure `OPENROUTER_API_KEY` and `OPENROUTER_MODEL`.
+4. Start the server: `npm run dev`
+5. Open `http://localhost:3000`.
 
-```bash
-npm install
-```
+## Architecture
 
-Create a `.env` file using `.env.example` as a reference:
+Frontend → Routes → Controller → Crawler → Metric Analyzers → Scoring Service → OpenRouter → JSON Response
 
-```env
-PORT=3000
-GEMINI_API_KEY=your_api_key
-GEMINI_MODEL=gemini-3.5-flash-lite
-```
+Reusable utilities include ApiError, ApiResponse and asyncHandler.
 
-Start the application:
+## SEO Metrics
 
-```bash
-npm run dev
-```
+| Metric            | Weight | Criteria                                                |
+| ----------------- | -----: | ------------------------------------------------------- |
+| Metadata          |    25% | Title: 30–60 characters; description: 70–160 characters |
+| Broken Links      |    30% | Zero confirmed broken internal links                    |
+| Heading Structure |    15% | Proper H1 and heading hierarchy                         |
+| Image Alt Text    |    10% | At least 90% coverage                                   |
+| Structured Data   |    20% | Recognized, parseable JSON-LD                           |
 
-Open `http://localhost:3000`.
+Scores are calculated from crawler evidence. Non-applicable metrics are excluded and applicable weights are normalized.
 
-The SEO audit works even without a Gemini API key.
+OpenRouter generates recommendations but does not determine SEO scores.
 
 ## API
 
-### POST /api/audit
+`POST /api/audit`
 
 Request:
 
@@ -61,67 +58,20 @@ Request:
 }
 ```
 
-Returns the SEO score, metric breakdown, crawl statistics,
-page-level findings, warnings and AI recommendations.
-
-### GET /api/health
-
-Returns the API health status.
-
-## Architecture
-
-```text
-Frontend
-   |
-Express Routes
-   |
-Audit Controller
-   |
-Website Crawler
-   |
-SEO Metric Analyzers
-   |
-Weighted Scoring
-   |
-Gemini Recommendations
-   |
-JSON Response
-```
-
-ApiError, ApiResponse and asyncHandler provide consistent
-response handling and separation of concerns.
-
-## SEO Metrics
-
-| Metric          | Measurement                   | Pass Criteria                                 | Weight |
-| --------------- | ----------------------------- | --------------------------------------------- | -----: |
-| Metadata        | Title and description lengths | Title: 30-60, Description: 70-160             |    25% |
-| Broken Links    | Internal HTTP errors          | Zero confirmed broken links, all verified     |    30% |
-| Headings        | HTML heading hierarchy        | One non-empty H1 and valid heading order      |    15% |
-| Image Alt       | Alternative text coverage     | At least 90%                                  |    10% |
-| Structured Data | Relevant JSON-LD presence     | Recognized schema without JSON parsing errors |    20% |
-
-The overall score is calculated using weighted metric scores.
-Non-applicable metrics are excluded and remaining weights
-are normalized.
-
-AI does not calculate or modify the SEO score.
+`GET /api/health`
 
 ## Testing
 
-```bash
-npm test
-```
+Run `npm test`.
 
-46 automated tests cover metric calculations, boundary
-conditions, URL validation, scoring and API behavior.
+The project includes 46 automated tests covering metrics, scoring, URL validation and API behavior.
 
 ## Limitations
 
 - Maximum 30 audited pages and 200 HTTP requests.
-- Same-origin crawling only.
-- JavaScript-rendered content is not evaluated.
-- Heading and structured data checks are heuristics.
+- No JavaScript rendering.
+- Limited crawl coverage may affect score reliability.
+- Free AI model availability depends on provider capacity.
 - AI recommendations require human review.
 
-See RESULTS.md for a real website audit.
+See RESULTS.md for real-world audit findings.

@@ -2,69 +2,40 @@
 
 ## Metric Selection
 
-- Heading Structure: Helps evaluate content organization
-  and accessibility.
+Heading structure, image alternative text and structured data were selected alongside the mandatory metadata and broken-link metrics.
 
-- Image Alternative Text: Supports accessibility and helps
-  describe image content.
+These provide insights into content organization, accessibility and search engine understanding.
 
-- Structured Data: Helps search engines interpret product
-  and business information.
+## Evidence-Based Scoring
 
-These metrics were selected because they are measurable
-from HTML and provide actionable findings.
+Deterministic weighted scoring ensures transparency and reproducibility.
 
-## Design Decisions
+Weights reflect engineering judgment rather than official search engine ranking formulas.
 
-1. Deterministic Scoring
+## Crawling
 
-   Scores are calculated from crawler evidence rather than AI
-   responses, making them reproducible for the same input data.
+Breadth-first crawling prioritizes pages closer to the starting URL.
 
-2. Bounded BFS Crawling
+Request, depth and duration limits prevent excessive crawling. Unverified links are reported separately from confirmed broken links.
 
-   Crawling is limited to 30 pages, depth 3 and 200 requests
-   to balance coverage, execution time and server load.
+## AI Integration
 
-3. Incomplete Evidence
+OpenRouter was selected to generate structured, evidence-based recommendations.
 
-   Unverified links are reported separately from broken links.
-   Non-applicable metrics are excluded from scoring rather
-   than automatically receiving zero or full marks.
+Responses undergo local validation. AI failure does not interrupt the core SEO audit.
 
-4. Graceful Degradation
+The model's default reasoning behavior is preserved for compatibility.
 
-   AI failure does not prevent the core SEO audit from
-   completing.
+## Assumptions and Limitations
 
-## Assumptions
+- Raw HTML is sufficient for an initial SEO audit.
+- Image accessibility checks are heuristic.
+- JSON-LD detection does not guarantee complete schema validity.
+- The initial page is fetched before robots.txt evaluation.
+- Limited coverage may affect score reliability.
 
-- Metadata length limits follow the assignment requirements.
-- Metric weights are custom business-oriented choices.
-- Heading hierarchy and JSON-LD presence are heuristic checks.
-- Empty image alt text requires contextual review.
+## Decisions to Revisit
 
-## Three Decisions to Revisit
-
-1. Page Classification
-
-   Separate marketing pages from login and utility pages,
-   since their SEO requirements differ.
-
-2. Component-Level Findings
-
-   Group repeated heading and image issues by shared
-   components instead of treating every occurrence separately.
-
-3. Coverage-Aware Scoring
-
-   Reconsider whether partially verified metrics should
-   contribute their full weight to the overall score.
-
-## Known Limitations
-
-The initial page is fetched before robots.txt to resolve
-the final origin. This ordering should be improved.
-
-The current implementation is intended as a bounded audit
-prototype, not a production-grade crawling platform.
+1. Classify marketing, documentation and utility pages separately.
+2. Group repeated component-level SEO issues.
+3. Introduce coverage-aware scoring.
