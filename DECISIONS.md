@@ -1,39 +1,70 @@
 # Engineering Decisions
 
-## Architecture
+## Metric Selection
 
-- Node.js and Express reduce implementation complexity.
-- No database is required for on-demand audits.
-- Application configuration and server initialization are separated for testing.
-- Reusable API utilities provide consistent responses.
+- Heading Structure: Helps evaluate content organization
+  and accessibility.
 
-## URL Handling and Crawling
+- Image Alternative Text: Supports accessibility and helps
+  describe image content.
 
-- Missing protocols default to HTTPS.
-- Private IP addresses are rejected during validation and connection resolution to reduce SSRF risks.
-- Tracking parameters are removed, while content-related parameters, path casing and trailing slashes are preserved.
-- BFS prioritizes pages closer to the starting page.
-- A queue index avoids repeatedly shifting array elements.
-- Response caching reduces redundant HTTP requests.
-- The final starting URL establishes the website origin.
-- Relative links respect the HTML base element.
+- Structured Data: Helps search engines interpret product
+  and business information.
 
-## Ambiguities and Assumptions
+These metrics were selected because they are measurable
+from HTML and provide actionable findings.
 
-The assignment does not define crawl limits, internal website boundaries or handling of network failures.
+## Design Decisions
 
-The crawler uses 30 pages, three levels of depth, 200 requests and a target duration of 120 seconds.
+1. Deterministic Scoring
 
-Internal links are defined as same-origin URLs.
+   Scores are calculated from crawler evidence rather than AI
+   responses, making them reproducible for the same input data.
 
-HTTP 4xx and 5xx responses are classified as broken. Network failures, blocked destinations and unchecked URLs are classified as unverified.
+2. Bounded BFS Crawling
 
-Broken links retain their source pages to help prioritize widespread issues.
+   Crawling is limited to 30 pages, depth 3 and 200 requests
+   to balance coverage, execution time and server load.
 
-Coverage is measured against discovered URLs rather than the unknown total number of website pages.
+3. Incomplete Evidence
 
-## Decisions to Revisit
+   Unverified links are reported separately from broken links.
+   Non-applicable metrics are excluded from scoring rather
+   than automatically receiving zero or full marks.
 
-1. Adaptive crawl limits and more accurate coverage measurement.
-2. Browser-based crawling for JavaScript-rendered websites.
-3. SEO scoring weights and their relationship to business priorities.
+4. Graceful Degradation
+
+   AI failure does not prevent the core SEO audit from
+   completing.
+
+## Assumptions
+
+- Metadata length limits follow the assignment requirements.
+- Metric weights are custom business-oriented choices.
+- Heading hierarchy and JSON-LD presence are heuristic checks.
+- Empty image alt text requires contextual review.
+
+## Three Decisions to Revisit
+
+1. Page Classification
+
+   Separate marketing pages from login and utility pages,
+   since their SEO requirements differ.
+
+2. Component-Level Findings
+
+   Group repeated heading and image issues by shared
+   components instead of treating every occurrence separately.
+
+3. Coverage-Aware Scoring
+
+   Reconsider whether partially verified metrics should
+   contribute their full weight to the overall score.
+
+## Known Limitations
+
+The initial page is fetched before robots.txt to resolve
+the final origin. This ordering should be improved.
+
+The current implementation is intended as a bounded audit
+prototype, not a production-grade crawling platform.

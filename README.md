@@ -1,34 +1,28 @@
 # AI Marketing Intelligence Assistant
 
-An AI-assisted SEO auditing application designed to help marketing teams identify website issues and generate actionable recommendations.
+A website SEO auditing tool that analyzes technical SEO metrics,
+calculates a weighted score, and generates prioritized marketing
+recommendations using Gemini AI.
 
-## Objective
+## Features
 
-The application accepts a website URL, crawls its internal pages, evaluates five SEO metrics, calculates an overall SEO score and generates prioritized recommendations using an LLM.
+- Breadth-first website crawling
+- Five measurable SEO metrics
+- Deterministic weighted scoring
+- Page-level audit evidence
+- AI-generated 7-day action plan
+- Responsive dashboard and JSON report export
+- URL validation and centralized error handling
 
-## SEO Metrics
+## Tech Stack
 
-| Metric                     | Purpose                                       |
-| -------------------------- | --------------------------------------------- |
-| Title and Meta Description | Evaluate metadata presence and length         |
-| Broken Internal Links      | Identify broken internal URLs                 |
-| Heading Structure          | Evaluate content organization                 |
-| Image Alt Text             | Evaluate image accessibility                  |
-| Structured Data            | Evaluate machine-readable website information |
+- Backend: Node.js, Express.js
+- Crawling: Axios, Cheerio, robots-parser
+- AI: Google Gemini
+- Frontend: HTML, CSS, JavaScript
+- Testing: Jest, Supertest
 
-## Technology Stack
-
-- Node.js
-- Express.js
-- Axios
-- Cheerio
-- robots-parser
-- ipaddr.js
-- Gemini API
-- HTML, CSS and JavaScript
-- Jest and Supertest
-
-## Installation
+## Setup
 
 Install dependencies:
 
@@ -36,90 +30,98 @@ Install dependencies:
 npm install
 ```
 
-Create a `.env` file using `.env.example` as a reference.
+Create a `.env` file using `.env.example` as a reference:
 
 ```env
 PORT=3000
 GEMINI_API_KEY=your_api_key
+GEMINI_MODEL=gemini-3.5-flash-lite
 ```
 
-Start the development server:
+Start the application:
 
 ```bash
 npm run dev
 ```
 
-## API Endpoints
+Open `http://localhost:3000`.
 
-### Health Check
+The SEO audit works even without a Gemini API key.
 
-```http
-GET /api/health
+## API
+
+### POST /api/audit
+
+Request:
+
+```json
+{
+  "url": "https://plausible.io",
+  "includeAI": true
+}
 ```
 
-Checks whether the backend is running.
+Returns the SEO score, metric breakdown, crawl statistics,
+page-level findings, warnings and AI recommendations.
+
+### GET /api/health
+
+Returns the API health status.
 
 ## Architecture
 
-The application separates controllers, routes, services, metrics, configuration, middleware and reusable utilities.
+```text
+Frontend
+   |
+Express Routes
+   |
+Audit Controller
+   |
+Website Crawler
+   |
+SEO Metric Analyzers
+   |
+Weighted Scoring
+   |
+Gemini Recommendations
+   |
+JSON Response
+```
 
-ApiError, ApiResponse and asyncHandler provide consistent API responses and centralized error handling.
+ApiError, ApiResponse and asyncHandler provide consistent
+response handling and separation of concerns.
 
-The website crawler uses breadth-first search to discover internal links and prioritize pages closer to the starting page.
+## SEO Metrics
 
-SEO metrics and scores will be calculated programmatically. The LLM will only generate recommendations based on the calculated results.
+| Metric          | Measurement                   | Pass Criteria                                 | Weight |
+| --------------- | ----------------------------- | --------------------------------------------- | -----: |
+| Metadata        | Title and description lengths | Title: 30-60, Description: 70-160             |    25% |
+| Broken Links    | Internal HTTP errors          | Zero confirmed broken links, all verified     |    30% |
+| Headings        | HTML heading hierarchy        | One non-empty H1 and valid heading order      |    15% |
+| Image Alt       | Alternative text coverage     | At least 90%                                  |    10% |
+| Structured Data | Relevant JSON-LD presence     | Recognized schema without JSON parsing errors |    20% |
 
-## Crawler Features
+The overall score is calculated using weighted metric scores.
+Non-applicable metrics are excluded and remaining weights
+are normalized.
 
-- Breadth-first website traversal.
-- Same-origin crawling.
-- URL normalization and duplicate prevention.
-- Response caching.
-- HTTP redirect handling.
-- robots.txt handling.
-- Private IP address validation.
-- Broken and unverified link classification.
-- Tracking source pages for broken links.
-- Configurable crawling limits.
-- Crawl coverage and execution statistics.
+AI does not calculate or modify the SEO score.
 
-## Crawler Configuration
+## Testing
 
-| Setting                     | Value            |
-| --------------------------- | ---------------- |
-| Maximum HTML pages          | 30               |
-| Maximum depth               | 3                |
-| Maximum HTTP requests       | 200              |
-| Request timeout             | 8 seconds        |
-| Request delay               | 300 milliseconds |
-| Maximum redirects           | 5                |
-| Maximum response size       | 2 MB             |
-| Target crawl duration limit | 120 seconds      |
+```bash
+npm test
+```
 
-## Development Status
+46 automated tests cover metric calculations, boundary
+conditions, URL validation, scoring and API behavior.
 
-- [x] Project initialization
-- [x] Dependency installation
-- [x] API utilities
-- [x] Centralized error handling
-- [x] Express server
-- [x] URL validation
-- [x] URL normalization
-- [x] Crawler configuration
-- [x] Website crawler
-- [x] Broken link detection
-- [ ] Remaining SEO metrics
-- [ ] SEO scoring
-- [ ] AI integration
-- [ ] Frontend interface
-- [ ] Automated tests
+## Limitations
 
-## Current Limitations
+- Maximum 30 audited pages and 200 HTTP requests.
+- Same-origin crawling only.
+- JavaScript-rendered content is not evaluated.
+- Heading and structured data checks are heuristics.
+- AI recommendations require human review.
 
-- Only static HTML is analyzed.
-- Crawling is restricted to the selected website origin.
-- Crawl coverage represents audited pages relative to discovered URLs, not the complete website.
-- Network failures are reported as unverified rather than broken.
-- The initial URL is fetched to establish the final website origin before checking robots.txt.
-- DNS resolution may extend execution beyond the target crawl duration.
-- SEO scoring and AI recommendations are not yet implemented.
+See RESULTS.md for a real website audit.

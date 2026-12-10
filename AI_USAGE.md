@@ -2,42 +2,44 @@
 
 ## Tools Used
 
-ChatGPT
-
-## How AI Was Used
-
-ChatGPT was used to understand SEO concepts, interpret assignment requirements, explore architecture options and generate initial source code.
-
-AI assistance includes:
-
-- Project structure and dependency selection.
-- API utilities and centralized error handling.
-- URL validation and normalization.
-- BFS crawler implementation.
-- HTTP response caching and redirect handling.
-- robots.txt handling.
-- Broken and unverified link classification.
-- Security considerations and resource limits.
-- Initial documentation.
-
-The generated code requires review and testing before it can be considered reliable.
+- ChatGPT: Architecture planning, implementation assistance,
+  debugging, test generation and documentation.
+- Gemini: Generating marketing recommendations from
+  structured crawler evidence.
 
 ## AI Mistakes and Corrections
 
-### Case 1
+### 1. Unavailable Gemini Model
 
-Pending investigation and verification.
+ChatGPT initially suggested gemini-2.5-flash.
+The API returned a 404 error because the model was unavailable
+to new users.
 
-### Case 2
+The error was identified through server logs and resolved
+by switching to gemini-3.5-flash-lite.
 
-Pending investigation and verification.
+### 2. Imprecise Heading Recommendation
 
-## Independent Contribution
+An AI recommendation suggested correcting primary headings
+to H1 elements. However, the crawler evidence showed that
+many affected pages already contained an H1.
 
-Pending independent implementation or verification of a project component.
+The actual flagged issue was heading order, demonstrating
+the need to verify AI recommendations against audit evidence.
 
-## Improvements With One Additional Day
+## Verification
 
-Potential improvements include browser-rendered crawling, stronger crawl isolation and more accurate coverage measurement.
+- Tested the application through the browser.
+- Executed 46 automated tests successfully.
+- Performed a real website audit on Plausible Analytics.
+- Reviewed the generated JSON evidence.
 
-These will be evaluated after completing the application.
+## Independent Work
+
+[Describe one part you personally implemented or verified
+without AI assistance.]
+
+## With One More Day
+
+I would improve page classification, add controlled crawler
+integration tests and strengthen AI evidence validation.
