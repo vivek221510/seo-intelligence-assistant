@@ -1,166 +1,230 @@
 {
-  "website": "https://example.com/",
-  "auditedAt": "2026-12-10T16:34:47.006Z",
-  "summary": {
-    "pagesDiscovered": 1,
-    "pagesAudited": 1,
-    "internalLinksDiscovered": 0,
-    "internalLinksChecked": 0,
-    "brokenLinks": 0,
-    "unverifiedLinks": 0,
-    "redirectedLinks": 0,
-    "totalRequests": 2,
-    "crawlCoverage": 100,
-    "durationMs": 753
-  },
-  "seoScore": 0,
-  "grade": "Poor",
-  "auditConfidence": "LIMITED",
-  "scoring": {
-    "overallScore": 0,
-    "grade": "Poor",
-    "applicableWeight": 60,
-    "excludedWeight": 40,
-    "breakdown": [
-      {
-        "metric": "metadata",
-        "weight": 25,
-        "score": 0,
-        "earnedPoints": 0,
-        "included": true
-      },
-      {
-        "metric": "brokenLinks",
-        "weight": 30,
-        "score": null,
-        "earnedPoints": null,
-        "included": false
-      },
-      {
-        "metric": "headings",
-        "weight": 15,
-        "score": 0,
-        "earnedPoints": 0,
-        "included": true
-      },
-      {
-        "metric": "imageAlt",
-        "weight": 10,
-        "score": null,
-        "earnedPoints": null,
-        "included": false
-      },
-      {
-        "metric": "structuredData",
-        "weight": 20,
-        "score": 0,
-        "earnedPoints": 0,
-        "included": true
-      }
-    ]
-  },
-  "metrics": {
-    "metadata": {
-      "name": "Title and Meta Description",
-      "score": 0,
-      "status": "FAIL",
-      "totalPages": 1,
-      "passedPages": 0,
-      "failedPages": 1,
-      "results": [
-        {
-          "url": "https://example.com/",
-          "title": "Example Domain",
-          "titleLength": 14,
-          "titlePassed": false,
-          "description": "",
-          "descriptionLength": 0,
-          "descriptionPassed": false,
-          "passed": false,
-          "issues": [
-            "Title length must be 30-60 characters",
-            "Missing meta description"
-          ]
-        }
-      ]
-    },
-    "brokenLinks": {
-      "name": "Broken Internal Links",
-      "score": null,
-      "status": "PASS",
-      "totalLinks": 0,
-      "checkedLinks": 0,
-      "workingLinks": 0,
-      "brokenLinkCount": 0,
-      "unverifiedLinkCount": 0,
-      "verificationCoverage": null,
-      "results": [],
-      "unverifiedLinks": []
-    },
-    "headings": {
-      "name": "Heading Structure",
-      "score": 0,
-      "status": "FAIL",
-      "totalPages": 1,
-      "passedPages": 0,
-      "failedPages": 1,
-      "results": [
-        {
-          "url": "https://example.com/",
-          "h1Count": 0,
-          "h1Texts": [],
-          "totalHeadings": 0,
-          "passed": false,
-          "issues": [
-            "Missing H1 heading"
-          ]
-        }
-      ]
-    },
-    "imageAlt": {
-      "name": "Image Alternative Text",
-      "score": null,
-      "status": "NOT_APPLICABLE",
-      "totalImages": 0,
-      "validImages": 0,
-      "decorativeImages": 0,
-      "imagesNeedingReview": 0,
-      "results": [
-        {
-          "url": "https://example.com/",
-          "totalImages": 0,
-          "validImages": 0,
-          "decorativeImages": 0,
-          "imagesNeedingReview": 0,
-          "score": null,
-          "status": "NOT_APPLICABLE",
-          "issues": []
-        }
-      ]
-    },
-    "structuredData": {
-      "name": "Structured Data",
-      "score": 0,
-      "status": "FAIL",
-      "totalPages": 1,
-      "passedPages": 0,
-      "failedPages": 1,
-      "results": [
-        {
-          "url": "https://example.com/",
-          "scriptCount": 0,
-          "invalidScripts": 0,
-          "schemaTypes": [],
-          "relevantTypes": [],
-          "passed": false,
-          "issues": [
-            "No JSON-LD structured data found"
-          ]
-        }
-      ]
-    }
-  },
-  "warnings": [
-    "Some metrics were excluded from scoring due to unavailable or non-applicable data"
-  ]
+    "statusCode":  200,
+    "data":  {
+                 "website":  "https://example.com/",
+                 "auditedAt":  "2026-12-10T16:44:55.193Z",
+                 "summary":  {
+                                 "pagesDiscovered":  1,
+                                 "pagesAudited":  1,
+                                 "internalLinksDiscovered":  0,
+                                 "internalLinksChecked":  0,
+                                 "brokenLinks":  0,
+                                 "unverifiedLinks":  0,
+                                 "redirectedLinks":  0,
+                                 "totalRequests":  2,
+                                 "crawlCoverage":  100,
+                                 "durationMs":  739
+                             },
+                 "seoScore":  0,
+                 "grade":  "Poor",
+                 "auditConfidence":  "LIMITED",
+                 "scoring":  {
+                                 "overallScore":  0,
+                                 "grade":  "Poor",
+                                 "applicableWeight":  60,
+                                 "excludedWeight":  40,
+                                 "breakdown":  [
+                                                   {
+                                                       "metric":  "metadata",
+                                                       "weight":  25,
+                                                       "score":  0,
+                                                       "earnedPoints":  0,
+                                                       "included":  true
+                                                   },
+                                                   {
+                                                       "metric":  "brokenLinks",
+                                                       "weight":  30,
+                                                       "score":  null,
+                                                       "earnedPoints":  null,
+                                                       "included":  false
+                                                   },
+                                                   {
+                                                       "metric":  "headings",
+                                                       "weight":  15,
+                                                       "score":  0,
+                                                       "earnedPoints":  0,
+                                                       "included":  true
+                                                   },
+                                                   {
+                                                       "metric":  "imageAlt",
+                                                       "weight":  10,
+                                                       "score":  null,
+                                                       "earnedPoints":  null,
+                                                       "included":  false
+                                                   },
+                                                   {
+                                                       "metric":  "structuredData",
+                                                       "weight":  20,
+                                                       "score":  0,
+                                                       "earnedPoints":  0,
+                                                       "included":  true
+                                                   }
+                                               ]
+                             },
+                 "metrics":  {
+                                 "metadata":  {
+                                                  "name":  "Title and Meta Description",
+                                                  "score":  0,
+                                                  "status":  "FAIL",
+                                                  "totalPages":  1,
+                                                  "passedPages":  0,
+                                                  "failedPages":  1,
+                                                  "results":  [
+                                                                  {
+                                                                      "url":  "https://example.com/",
+                                                                      "title":  "Example Domain",
+                                                                      "titleLength":  14,
+                                                                      "titlePassed":  false,
+                                                                      "description":  "",
+                                                                      "descriptionLength":  0,
+                                                                      "descriptionPassed":  false,
+                                                                      "passed":  false,
+                                                                      "issues":  [
+                                                                                     "Title length must be 30-60 characters",
+                                                                                     "Missing meta description"
+                                                                                 ]
+                                                                  }
+                                                              ]
+                                              },
+                                 "brokenLinks":  {
+                                                     "name":  "Broken Internal Links",
+                                                     "score":  null,
+                                                     "status":  "PASS",
+                                                     "totalLinks":  0,
+                                                     "checkedLinks":  0,
+                                                     "workingLinks":  0,
+                                                     "brokenLinkCount":  0,
+                                                     "unverifiedLinkCount":  0,
+                                                     "verificationCoverage":  null,
+                                                     "results":  [
+
+                                                                 ],
+                                                     "unverifiedLinks":  [
+
+                                                                         ]
+                                                 },
+                                 "headings":  {
+                                                  "name":  "Heading Structure",
+                                                  "score":  0,
+                                                  "status":  "FAIL",
+                                                  "totalPages":  1,
+                                                  "passedPages":  0,
+                                                  "failedPages":  1,
+                                                  "results":  [
+                                                                  {
+                                                                      "url":  "https://example.com/",
+                                                                      "h1Count":  0,
+                                                                      "h1Texts":  [
+
+                                                                                  ],
+                                                                      "totalHeadings":  0,
+                                                                      "passed":  false,
+                                                                      "issues":  [
+                                                                                     "Missing H1 heading"
+                                                                                 ]
+                                                                  }
+                                                              ]
+                                              },
+                                 "imageAlt":  {
+                                                  "name":  "Image Alternative Text",
+                                                  "score":  null,
+                                                  "status":  "NOT_APPLICABLE",
+                                                  "totalImages":  0,
+                                                  "validImages":  0,
+                                                  "decorativeImages":  0,
+                                                  "imagesNeedingReview":  0,
+                                                  "results":  [
+                                                                  {
+                                                                      "url":  "https://example.com/",
+                                                                      "totalImages":  0,
+                                                                      "validImages":  0,
+                                                                      "decorativeImages":  0,
+                                                                      "imagesNeedingReview":  0,
+                                                                      "score":  null,
+                                                                      "status":  "NOT_APPLICABLE",
+                                                                      "issues":  [
+
+                                                                                 ]
+                                                                  }
+                                                              ]
+                                              },
+                                 "structuredData":  {
+                                                        "name":  "Structured Data",
+                                                        "score":  0,
+                                                        "status":  "FAIL",
+                                                        "totalPages":  1,
+                                                        "passedPages":  0,
+                                                        "failedPages":  1,
+                                                        "results":  [
+                                                                        {
+                                                                            "url":  "https://example.com/",
+                                                                            "scriptCount":  0,
+                                                                            "invalidScripts":  0,
+                                                                            "schemaTypes":  [
+
+                                                                                            ],
+                                                                            "relevantTypes":  [
+
+                                                                                              ],
+                                                                            "passed":  false,
+                                                                            "issues":  [
+                                                                                           "No JSON-LD structured data found"
+                                                                                       ]
+                                                                        }
+                                                                    ]
+                                                    }
+                             },
+                 "warnings":  [
+                                  "Some metrics were excluded from scoring due to unavailable or non-applicable data"
+                              ],
+                 "ai":  {
+                            "status":  "SUCCESS",
+                            "model":  "gemini-3.5-flash-lite",
+                            "executiveSummary":  "The audit of https://example.com/ reveals an SEO score of 0 with limited crawl coverage of 1 page discovered. Confirmed issues include a short title length, missing meta description, missing H1 heading, and lack of JSON-LD structured data.",
+                            "recommendations":  [
+                                                    {
+                                                        "priority":  "HIGH",
+                                                        "metric":  "metadata",
+                                                        "issue":  "Title length is too short and meta description is missing",
+                                                        "evidence":  "Title length 14 characters, description length 0 on https://example.com/",
+                                                        "affectedUrls":  [
+                                                                             "https://example.com/"
+                                                                         ],
+                                                        "action":  "Update the title tag to be between 30 and 60 characters long and add a descriptive meta description.",
+                                                        "businessImpact":  "Improves click-through rates and helps search engines understand the page content.",
+                                                        "estimatedEffort":  "LOW",
+                                                        "timeline":  "Day 1"
+                                                    },
+                                                    {
+                                                        "priority":  "HIGH",
+                                                        "metric":  "headings",
+                                                        "issue":  "Missing H1 heading",
+                                                        "evidence":  "Missing H1 heading found on https://example.com/",
+                                                        "affectedUrls":  [
+                                                                             "https://example.com/"
+                                                                         ],
+                                                        "action":  "Add a single, descriptive H1 heading to the page.",
+                                                        "businessImpact":  "Helps search engines properly interpret the primary topic of the page.",
+                                                        "estimatedEffort":  "LOW",
+                                                        "timeline":  "Day 2"
+                                                    },
+                                                    {
+                                                        "priority":  "MEDIUM",
+                                                        "metric":  "structuredData",
+                                                        "issue":  "No JSON-LD structured data found",
+                                                        "evidence":  "No JSON-LD structured data found on https://example.com/",
+                                                        "affectedUrls":  [
+                                                                             "https://example.com/"
+                                                                         ],
+                                                        "action":  "Implement relevant JSON-LD structured data for the website.",
+                                                        "businessImpact":  "Enhances search engine comprehension and enables rich search results.",
+                                                        "estimatedEffort":  "MEDIUM",
+                                                        "timeline":  "Day 3 to Day 4"
+                                                    }
+                                                ]
+                        },
+                 "executionTimeMs":  9694
+             },
+    "message":  "Website audit completed successfully",
+    "success":  true
 }
