@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>SEO Intelligence Assistant</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <header class="navbar">
+      <div class="brand">
+        <div class="logo">S</div>
+
+        <div>
+          <h2>SEO Intelligence</h2>
+          <span>Marketing Intelligence Assistant</span>
+        </div>
+      </div>
+
+      <div class="system-badge">
+        <span class="status-dot"></span>
+        Audit Engine
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <div class="eyebrow">TECHNICAL SEO × ARTIFICIAL INTELLIGENCE</div>
+
+        <h1>
+          Understand your website.
+          <span>Improve what matters.</span>
+        </h1>
+
+        <p>
+          Discover technical SEO issues, measure website performance against
+          five audit metrics and receive an actionable AI-powered improvement
+          plan.
+        </p>
+
+        <form id="auditForm" class="audit-form">
+          <div class="input-group">
+            <input
+              type="text"
+              id="websiteUrl"
+              placeholder="Enter website URL"
+              aria-label="Website URL"
+              maxlength="2048"
+              required
+            />
+
+            <button type="submit" id="auditButton">Run SEO Audit →</button>
+          </div>
+
+          <label class="checkbox-label">
+            <input type="checkbox" id="includeAI" checked />
+
+            Include AI-generated recommendations
+          </label>
+        </form>
+
+        <div class="hero-tags">
+          <span>5 SEO Metrics</span>
+          <span>Evidence-Based Scoring</span>
+          <span>AI Action Plan</span>
+        </div>
+      </section>
+
+      <div id="errorBox" class="error-box hidden" role="alert"></div>
+
+      <section
+        id="loadingSection"
+        class="loading-section hidden"
+        aria-live="polite"
+      >
+        <div class="spinner"></div>
+
+        <h2>Analyzing your website</h2>
+
+        <p id="loadingMessage">Discovering website pages...</p>
+
+        <span id="elapsedTime"> Elapsed time: 0s </span>
+
+        <p class="muted">Larger websites may take a few minutes.</p>
+      </section>
+
+      <section id="dashboard" class="hidden">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow">AUDIT REPORT</div>
+
+            <h2 id="auditedWebsite"></h2>
+
+            <p id="auditDate"></p>
+          </div>
+
+          <button id="downloadButton" class="secondary-button" type="button">
+            ↓ Download JSON
+          </button>
+        </div>
+
+        <div class="overview-grid">
+          <article class="panel score-panel">
+            <h3>Overall SEO Score</h3>
+
+            <div class="score-ring" id="scoreRing">
+              <div class="score-inner">
+                <strong id="scoreValue">--</strong>
+                <span>OUT OF 100</span>
+              </div>
+            </div>
+
+            <h3 id="scoreGrade"></h3>
+
+            <p id="confidenceLabel"></p>
+
+            <p class="muted small">
+              Custom audit score, not an official search engine ranking score.
+            </p>
+          </article>
+
+          <article class="panel statistics-panel">
+            <h3>Crawl Overview</h3>
+
+            <div class="statistics-grid" id="statisticsGrid"></div>
+
+            <div class="coverage-section">
+              <div class="coverage-heading">
+                <span>Discovered URL Coverage</span>
+                <strong id="coverageValue"></strong>
+              </div>
+
+              <div class="progress-track">
+                <div id="coverageBar"></div>
+              </div>
+
+              <p class="muted small">
+                Audited HTML pages relative to discovered URLs, not the entire
+                website.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <section id="warningsSection" class="warning-panel hidden">
+          <h3>Audit Limitations</h3>
+          <ul id="warningsList"></ul>
+        </section>
+
+        <section class="report-section">
+          <div class="section-header">
+            <div>
+              <div class="eyebrow">SEO PERFORMANCE</div>
+              <h2>Metric Breakdown</h2>
+            </div>
+
+            <span class="muted"> Five measurable indicators </span>
+          </div>
+
+          <div id="metricsGrid" class="metrics-grid"></div>
+        </section>
+
+        <section class="report-section">
+          <div class="section-header">
+            <div>
+              <div class="eyebrow">AUDIT EVIDENCE</div>
+              <h2>Detailed Findings</h2>
+            </div>
+          </div>
+
+          <div id="findingsContainer"></div>
+        </section>
+
+        <section class="report-section">
+          <div class="section-header">
+            <div>
+              <div class="eyebrow">AI MARKETING INTELLIGENCE</div>
+
+              <h2>Your 7-Day Action Plan</h2>
+            </div>
+
+            <span id="aiStatus" class="badge"></span>
+          </div>
+
+          <div id="aiSummary" class="panel ai-summary"></div>
+
+          <div id="recommendationsContainer" class="recommendations-grid"></div>
+        </section>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        SEO Intelligence Assistant · Technical SEO and AI-powered marketing
+        insights
+      </p>
+
+      <p>
+        Scores are calculated programmatically. AI provides recommendations
+        only.
+      </p>
+    </footer>
+  </body>
+</html>
