@@ -1,0 +1,2447 @@
+{
+  "statusCode": 200,
+  "data": {
+    "website": "https://plausible.io/",
+    "auditedAt": "2026-12-10T17:06:55.166Z",
+    "summary": {
+      "pagesDiscovered": 273,
+      "pagesAudited": 30,
+      "internalLinksDiscovered": 273,
+      "internalLinksChecked": 196,
+      "brokenLinks": 0,
+      "unverifiedLinks": 77,
+      "redirectedLinks": 2,
+      "totalRequests": 200,
+      "crawlCoverage": 10.99,
+      "durationMs": 89909
+    },
+    "seoScore": 59.24,
+    "grade": "Needs Improvement",
+    "auditConfidence": "LIMITED",
+    "scoring": {
+      "overallScore": 59.24,
+      "grade": "Needs Improvement",
+      "applicableWeight": 100,
+      "excludedWeight": 0,
+      "breakdown": [
+        {
+          "metric": "metadata",
+          "weight": 25,
+          "score": 16.67,
+          "earnedPoints": 4.17,
+          "included": true
+        },
+        {
+          "metric": "brokenLinks",
+          "weight": 30,
+          "score": 100,
+          "earnedPoints": 30,
+          "included": true
+        },
+        {
+          "metric": "headings",
+          "weight": 15,
+          "score": 10,
+          "earnedPoints": 1.5,
+          "included": true
+        },
+        {
+          "metric": "imageAlt",
+          "weight": 10,
+          "score": 62.41,
+          "earnedPoints": 6.24,
+          "included": true
+        },
+        {
+          "metric": "structuredData",
+          "weight": 20,
+          "score": 86.67,
+          "earnedPoints": 17.33,
+          "included": true
+        }
+      ]
+    },
+    "metrics": {
+      "metadata": {
+        "name": "Title and Meta Description",
+        "score": 16.666666666666664,
+        "status": "FAIL",
+        "totalPages": 30,
+        "passedPages": 5,
+        "failedPages": 25,
+        "results": [
+          {
+            "url": "https://plausible.io/",
+            "title": "Plausible Analytics | Simple, privacy-friendly Google Analytics alternative",
+            "titleLength": 75,
+            "titlePassed": false,
+            "description": "Plausible is a lightweight and open-source Google Analytics alternative. Your website data is 100% yours and the privacy of your visitors is respected.",
+            "descriptionLength": 151,
+            "descriptionPassed": true,
+            "passed": false,
+            "issues": [
+              "Title length must be 30-60 characters"
+            ]
+          },
+          {
+            "url": "https://plausible.io/simple-web-analytics",
+            "title": "Simple web analytics for people who just want the numbers | Plausible Analytics",
+            "titleLength": 79,
+            "titlePassed": false,
+            "description": "Simple web analytics that shows you what matters, nothing more. One dashboard, no complex menus, no cookies, no consent banners. See your data the moment you install it.",
+            "descriptionLength": 169,
+            "descriptionPassed": false,
+            "passed": false,
+            "issues": [
+              "Title length must be 30-60 characters",
+              "Meta description length must be 70-160 characters"
+            ]
+          },
+          {
+            "url": "https://plausible.io/lightweight-web-analytics",
+            "title": "Lightweight web analytics built for fast-loading websites | Plausible Analytics",
+            "titleLength": 79,
+            "titlePassed": false,
+            "description": "Plausible Analytics is a lightweight alternative to Google Analytics. A tiny script, no cookies, no consent banner and no negative effect on your Core Web Vitals.",
+            "descriptionLength": 162,
+            "descriptionPassed": false,
+            "passed": false,
+            "issues": [
+              "Title length must be 30-60 characters",
+              "Meta description length must be 70-160 characters"
+            ]
+          },
+          {
+            "url": "https://plausible.io/privacy-focused-web-analytics",
+            "title": "Privacy-focused web analytics: no cookies, no personal data, no consent banner | Plausible Analytics",
+            "titleLength": 100,
+            "titlePassed": false,
+            "description": "Privacy-friendly web analytics without cookies, consent banners or personal data collection. GDPR, CCPA and PECR compliant out of the box. Your data stays in the EU.",
+            "descriptionLength": 165,
+            "descriptionPassed": false,
+            "passed": false,
+            "issues": [
+              "Title length must be 30-60 characters",
+              "Meta description length must be 70-160 characters"
+            ]
+          },
+          {
+            "url": "https://plausible.io/open-source-website-analytics",
+            "title": "Open source Google Analytics alternative | Plausible Analytics",
+            "titleLength": 62,
+            "titlePassed": false,
+            "description": "Plausible is an open source analytics tool. Open source means anyone can audit the code and verify how your data is handled. A privacy-friendly Google Analytics alternative.",
+            "descriptionLength": 173,
+            "descriptionPassed": false,
+            "passed": false,
+            "issues": [
+              "Title length must be 30-60 characters",
+              "Meta description length must be 70-160 characters"
+            ]
+          },
+          {
+            "url": "https://plausible.io/eu-hosted-web-analytics",
+            "title": "EU-hosted web analytics with no data transfers outside Europe | Plausible Analytics",
+            "titleLength": 83,
+            "titlePassed": false,
+            "description": "Plausible Analytics is incorporated, built and hosted in the EU. All visitor data is processed on European-owned infrastructure and never leaves the EU.",
+            "descriptionLength": 152,
+            "descriptionPassed": true,
+            "passed": false,
+            "issues": [
+              "Title length must be 30-60 characters"
+            ]
+          },
+          {
+            "url": "https://plausible.io/for-ecommerce",
+            "title": "Web analytics for ecommerce: simple, accurate and privacy-friendly | Plausible Analytics",
+            "titleLength": 88,
+            "titlePassed": false,
+            "description": "Web analytics for ecommerce that doesn’t rely on cookies or consent banners. Simple dashboard, accurate data less affected by ad blocker blocking and a privacy-friendly alternative to Google Analytics.",
+            "descriptionLength": 201,
+            "descriptionPassed": false,
+            "passed": false,
+            "issues": [
+              "Title length must be 30-60 characters",
+              "Meta description length must be 70-160 characters"
+            ]
+          },
+          {
+            "url": "https://plausible.io/for-saas",
+            "title": "Web analytics for SaaS: track signups, activation and growth | Plausible Analytics",
+            "titleLength": 82,
+            "titlePassed": false,
+            "description": "Simple, accurate analytics for SaaS teams. Track trial signups, activation funnels and campaign attribution. No cookies, no consent banners, no GA complexity.",
+            "descriptionLength": 158,
+            "descriptionPassed": true,
+            "passed": false,
+            "issues": [
+              "Title length must be 30-60 characters"
+            ]
+          },
+          {
+            "url": "https://plausible.io/for-freelancers-agencies",
+            "title": "Google Analytics alternative for agencies and their clients | Plausible Analytics",
+            "titleLength": 81,
+            "titlePassed": false,
+            "description": "Run every client site from one Plausible account. Clients get a dashboard they can read without training, and no client site needs a cookie banner.",
+            "descriptionLength": 147,
+            "descriptionPassed": true,
+            "passed": false,
+            "issues": [
+              "Title length must be 30-60 characters"
+            ]
+          },
+          {
+            "url": "https://plausible.io/for-bloggers-creators",
+            "title": "Content analytics for publishers and content creators | Plausible Analytics",
+            "titleLength": 75,
+            "titlePassed": false,
+            "description": "Simple, accurate analytics for publishers and content teams. No cookie banners, no data gaps. Understand what drives traffic, engagement and subscriptions.",
+            "descriptionLength": 155,
+            "descriptionPassed": true,
+            "passed": false,
+            "issues": [
+              "Title length must be 30-60 characters"
+            ]
+          },
+          {
+            "url": "https://plausible.io/for-public-sector",
+            "title": "Privacy-first web analytics for the public sector | Plausible Analytics",
+            "titleLength": 71,
+            "titlePassed": false,
+            "description": "Privacy-first analytics for governments, municipalities, libraries and public institutions. No cookies, no consent banners, data on EU-owned infrastructure. Here’s what your procurement and compliance review needs to know.",
+            "descriptionLength": 222,
+            "descriptionPassed": false,
+            "passed": false,
+            "issues": [
+              "Title length must be 30-60 characters",
+              "Meta description length must be 70-160 characters"
+            ]
+          },
+          {
+            "url": "https://plausible.io/white-label-web-analytics",
+            "title": "White label web analytics for SaaS platforms and website builders | Plausible Analytics",
+            "titleLength": 87,
+            "titlePassed": false,
+            "description": "Embed a white-label analytics dashboard into your website builder, hosting service, SaaS platform or marketplace. No Plausible branding, no cookies, no analytics consent banner.",
+            "descriptionLength": 177,
+            "descriptionPassed": false,
+            "passed": false,
+            "issues": [
+              "Title length must be 30-60 characters",
+              "Meta description length must be 70-160 characters"
+            ]
+          },
+          {
+            "url": "https://plausible.io/enterprise-web-analytics",
+            "title": "Enterprise web analytics without the compliance headaches | Plausible Analytics",
+            "titleLength": 79,
+            "titlePassed": false,
+            "description": "See the traffic GA4 loses to cookie consent and ad blockers. Plausible is used by Stripe, Mozilla, Hugging Face, MongoDB, Harvard and 600+ other enterprise accounts. No cookies, no consent banners, EU hosting, DPA included.",
+            "descriptionLength": 223,
+            "descriptionPassed": false,
+            "passed": false,
+            "issues": [
+              "Title length must be 30-60 characters",
+              "Meta description length must be 70-160 characters"
+            ]
+          },
+          {
+            "url": "https://plausible.io/vs-google-analytics",
+            "title": "Plausible vs GA4: a simpler Google Analytics 4 alternative | Plausible Analytics",
+            "titleLength": 80,
+            "titlePassed": false,
+            "description": "Looking for a GA4 alternative? Plausible shows your traffic on one simple dashboard, with no cookie banner and no personal data. Installs with one script tag.",
+            "descriptionLength": 158,
+            "descriptionPassed": true,
+            "passed": false,
+            "issues": [
+              "Title length must be 30-60 characters"
+            ]
+          },
+          {
+            "url": "https://plausible.io/migrate-from-google-analytics",
+            "title": "How to migrate from Google Analytics to Plausible | Plausible Analytics",
+            "titleLength": 71,
+            "titlePassed": false,
+            "description": "A practical guide to switching from GA4 to Plausible. Import your historical data, recreate your reports and understand what changes.",
+            "descriptionLength": 133,
+            "descriptionPassed": true,
+            "passed": false,
+            "issues": [
+              "Title length must be 30-60 characters"
+            ]
+          },
+          {
+            "url": "https://plausible.io/vs-matomo",
+            "title": "Plausible vs Matomo: A simple, privacy-first alternative | Plausible Analytics",
+            "titleLength": 78,
+            "titlePassed": false,
+            "description": "Looking for a Matomo alternative? Plausible swaps dozens of reports for one simple dashboard. No cookies, no consent banner and a 2.5 KB script, not 22 KB.",
+            "descriptionLength": 155,
+            "descriptionPassed": true,
+            "passed": false,
+            "issues": [
+              "Title length must be 30-60 characters"
+            ]
+          },
+          {
+            "url": "https://plausible.io/vs-cloudflare-web-analytics",
+            "title": "Cloudflare Web Analytics vs Plausible: A dedicated tool vs a side feature | Plausible Analytics",
+            "titleLength": 95,
+            "titlePassed": false,
+            "description": "Cloudflare Web Analytics is free and privacy-friendly, but it is a limited side feature. Compare it with Plausible on history, campaigns, goals and independence.",
+            "descriptionLength": 161,
+            "descriptionPassed": false,
+            "passed": false,
+            "issues": [
+              "Title length must be 30-60 characters",
+              "Meta description length must be 70-160 characters"
+            ]
+          },
+          {
+            "url": "https://plausible.io/docs",
+            "title": "Plausible Analytics documentation | Plausible docs",
+            "titleLength": 50,
+            "titlePassed": true,
+            "description": "Plausible Analytics documentation. No cookies, no personal data, no consent banners. Get started with setup guides, dashboard explanations and feature references.",
+            "descriptionLength": 162,
+            "descriptionPassed": false,
+            "passed": false,
+            "issues": [
+              "Meta description length must be 70-160 characters"
+            ]
+          },
+          {
+            "url": "https://plausible.io/blog",
+            "title": "The Plausible Blog | Plausible Analytics",
+            "titleLength": 40,
+            "titlePassed": true,
+            "description": "Stay updated with the Plausible blog. Find practical guides, privacy insights, analytics tips, and the latest product updates.",
+            "descriptionLength": 126,
+            "descriptionPassed": true,
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/tools",
+            "title": "Free tools and calculators | Plausible Analytics",
+            "titleLength": 48,
+            "titlePassed": true,
+            "description": "Free calculators and utilities to help you understand your analytics data, evaluate campaign performance and get more out of Plausible.",
+            "descriptionLength": 135,
+            "descriptionPassed": true,
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/changelog",
+            "title": "What’s New | Plausible Analytics",
+            "titleLength": 32,
+            "titlePassed": true,
+            "description": "This is the changelog for Plausible Analytics. It lists new and updated features so you can get a quick overview of what’s new in your Plausible account.",
+            "descriptionLength": 153,
+            "descriptionPassed": true,
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/login",
+            "title": "Plausible · Simple, privacy-friendly alternative to Google Analytics",
+            "titleLength": 68,
+            "titlePassed": false,
+            "description": "Plausible is a lightweight and open-source web analytics tool. Your website data is 100% yours and the privacy of your visitors is respected.",
+            "descriptionLength": 141,
+            "descriptionPassed": true,
+            "passed": false,
+            "issues": [
+              "Title length must be 30-60 characters"
+            ]
+          },
+          {
+            "url": "https://plausible.io/register",
+            "title": "Plausible · Simple, privacy-friendly alternative to Google Analytics",
+            "titleLength": 68,
+            "titlePassed": false,
+            "description": "Plausible is a lightweight and open-source web analytics tool. Your website data is 100% yours and the privacy of your visitors is respected.",
+            "descriptionLength": 141,
+            "descriptionPassed": true,
+            "passed": false,
+            "issues": [
+              "Title length must be 30-60 characters"
+            ]
+          },
+          {
+            "url": "https://plausible.io/login?return_to=%2Fsites",
+            "title": "Plausible · Simple, privacy-friendly alternative to Google Analytics",
+            "titleLength": 68,
+            "titlePassed": false,
+            "description": "Plausible is a lightweight and open-source web analytics tool. Your website data is 100% yours and the privacy of your visitors is respected.",
+            "descriptionLength": 141,
+            "descriptionPassed": true,
+            "passed": false,
+            "issues": [
+              "Title length must be 30-60 characters"
+            ]
+          },
+          {
+            "url": "https://plausible.io/plausible.io",
+            "title": "Plausible Analytics: Live Demo",
+            "titleLength": 30,
+            "titlePassed": true,
+            "description": "Plausible is a lightweight and open-source web analytics tool. Your website data is 100% yours and the privacy of your visitors is respected.",
+            "descriptionLength": 141,
+            "descriptionPassed": true,
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/about",
+            "title": "About | Plausible Analytics",
+            "titleLength": 27,
+            "titlePassed": false,
+            "description": "Plausible Analytics is an independent, open source web analytics company. We’re a small, self-funded team building a privacy-friendly alternative to Google Analytics.",
+            "descriptionLength": 166,
+            "descriptionPassed": false,
+            "passed": false,
+            "issues": [
+              "Title length must be 30-60 characters",
+              "Meta description length must be 70-160 characters"
+            ]
+          },
+          {
+            "url": "https://plausible.io/contact",
+            "title": "Contact | Plausible Analytics",
+            "titleLength": 29,
+            "titlePassed": false,
+            "description": "Find answers to common questions about Plausible Analytics. Contact the team if you need further help.",
+            "descriptionLength": 102,
+            "descriptionPassed": true,
+            "passed": false,
+            "issues": [
+              "Title length must be 30-60 characters"
+            ]
+          },
+          {
+            "url": "https://plausible.io/cookieless-web-analytics",
+            "title": "Cookieless web analytics: accurate data without the consent banner | Plausible Analytics",
+            "titleLength": 88,
+            "titlePassed": false,
+            "description": "Cookieless web analytics and tracking without persistent identifiers or consent banners. Measure traffic and conversions while protecting visitor privacy.",
+            "descriptionLength": 154,
+            "descriptionPassed": true,
+            "passed": false,
+            "issues": [
+              "Title length must be 30-60 characters"
+            ]
+          },
+          {
+            "url": "https://plausible.io/features",
+            "title": "What you can do with Plausible | Plausible Analytics",
+            "titleLength": 52,
+            "titlePassed": true,
+            "description": "Explore what you can do with Plausible Analytics and discover features built to answer real questions about your website traffic.",
+            "descriptionLength": 129,
+            "descriptionPassed": true,
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/most-accurate-web-analytics",
+            "title": "Plausible: The more accurate alternative to Google Analytics | Plausible Analytics",
+            "titleLength": 82,
+            "titlePassed": false,
+            "description": "Google Analytics misses more data than most site owners realize. Here’s how Plausible delivers more accurate numbers by design.",
+            "descriptionLength": 127,
+            "descriptionPassed": true,
+            "passed": false,
+            "issues": [
+              "Title length must be 30-60 characters"
+            ]
+          }
+        ]
+      },
+      "brokenLinks": {
+        "name": "Broken Internal Links",
+        "score": 100,
+        "status": "INCOMPLETE",
+        "totalLinks": 273,
+        "checkedLinks": 196,
+        "workingLinks": 196,
+        "brokenLinkCount": 0,
+        "unverifiedLinkCount": 77,
+        "verificationCoverage": 71.79,
+        "results": [],
+        "unverifiedLinks": [
+          {
+            "url": "https://plausible.io/status",
+            "foundOn": [
+              "https://plausible.io/",
+              "https://plausible.io/simple-web-analytics",
+              "https://plausible.io/lightweight-web-analytics",
+              "https://plausible.io/privacy-focused-web-analytics",
+              "https://plausible.io/open-source-website-analytics",
+              "https://plausible.io/eu-hosted-web-analytics",
+              "https://plausible.io/for-ecommerce",
+              "https://plausible.io/for-saas",
+              "https://plausible.io/for-freelancers-agencies",
+              "https://plausible.io/for-bloggers-creators",
+              "https://plausible.io/for-public-sector",
+              "https://plausible.io/white-label-web-analytics",
+              "https://plausible.io/enterprise-web-analytics",
+              "https://plausible.io/vs-google-analytics",
+              "https://plausible.io/migrate-from-google-analytics",
+              "https://plausible.io/vs-matomo",
+              "https://plausible.io/vs-cloudflare-web-analytics",
+              "https://plausible.io/docs",
+              "https://plausible.io/blog",
+              "https://plausible.io/tools",
+              "https://plausible.io/changelog",
+              "https://plausible.io/plausible.io",
+              "https://plausible.io/about",
+              "https://plausible.io/contact",
+              "https://plausible.io/cookieless-web-analytics",
+              "https://plausible.io/features",
+              "https://plausible.io/most-accurate-web-analytics"
+            ],
+            "reason": "Destination outside allowed crawl scope"
+          },
+          {
+            "url": "https://plausible.io/blog/european-alternatives-trends-privacy-tech",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/seo-dead",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/google-looker-studio-guide",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/ai-referral-traffic-and-optimization",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/google-ads-tracking",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/analyzing-landing-pages",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/wordpress-categories",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/conversion-attribution-across-domain-subdomains",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/is-analytics-working-correctly",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/web-analytics-or-marketing-tool",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/custom-dimensions-analytics",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/track-file-downloads-in-web-analytics",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/funnels-conversion-optimization",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/paid-ads-cookieless-analytics",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/chrome-third-party-cookies",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/ua-vs-ga4",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/universal-google-analytics-is-dead",
+            "foundOn": [
+              "https://plausible.io/blog",
+              "https://plausible.io/changelog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/scaling-customer-support",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/google-amp",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/google-floc",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/track-404-errors",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/track-outbound-link-clicks",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/october-2020-recap",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/september-2020-recap",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/safari-privacy-report",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/best-marketing-practices",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/august-2020-recap",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/product-hunt-launch",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/analytics-metrics-definitions",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/july-2020-recap",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/referrer-policy",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/made-in-eu",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/june-2020-recap",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/self-hosted-web-analytics-beta",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/changelog-podcast",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/may-2020-recap",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/april-2020-recap",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/google-analytics-seo",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/google-analytics-alternatives",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/blog-post-changed-my-startup",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/march-2020-recap",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/february-2020-recap",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/january-2020-recap",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/google-analytics-and-privacy",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/plausible-is-going-open-source",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/plain-emails",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/june-2019-recap",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/replacing-google-products",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/launching-plausible",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/the-analytics-tool-i-want",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/dont-hide-behind-a-we",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/you-probably-dont-need-a-single-page-app",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/how-to-store-last-seen-for-users",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/technology-choices",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/blog/learning-design-as-a-developer",
+            "foundOn": [
+              "https://plausible.io/blog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/conversion-rate-calculator",
+            "foundOn": [
+              "https://plausible.io/tools"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/ab-test-significance-calculator",
+            "foundOn": [
+              "https://plausible.io/tools"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/ad-cost-calculator",
+            "foundOn": [
+              "https://plausible.io/tools"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/settings",
+            "foundOn": [
+              "https://plausible.io/changelog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/docs/custom-pageview-props",
+            "foundOn": [
+              "https://plausible.io/changelog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/docs/change-domain-name",
+            "foundOn": [
+              "https://plausible.io/changelog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/giving-back",
+            "foundOn": [
+              "https://plausible.io/changelog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/docs/webflow-integration",
+            "foundOn": [
+              "https://plausible.io/changelog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/docs/keyboard-shortcuts",
+            "foundOn": [
+              "https://plausible.io/changelog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/docs/excluding-pages",
+            "foundOn": [
+              "https://plausible.io/changelog"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/password/request-reset",
+            "foundOn": [
+              "https://plausible.io/login",
+              "https://plausible.io/login?return_to=%2Fsites"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/sso/login?return_to=&prefer=manual",
+            "foundOn": [
+              "https://plausible.io/login"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/sso/login?return_to=%2Fsites&prefer=manual",
+            "foundOn": [
+              "https://plausible.io/login?return_to=%2Fsites"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/docs/authors",
+            "foundOn": [
+              "https://plausible.io/about"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/docs/billing",
+            "foundOn": [
+              "https://plausible.io/contact"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/docs/bot-traffic-filtering",
+            "foundOn": [
+              "https://plausible.io/contact"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/vulnerability-disclosure-program",
+            "foundOn": [
+              "https://plausible.io/contact"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/docs/invoice-email",
+            "foundOn": [
+              "https://plausible.io/contact"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/docs/cancel-subscription",
+            "foundOn": [
+              "https://plausible.io/contact"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/docs/dashboard-faq",
+            "foundOn": [
+              "https://plausible.io/contact",
+              "https://plausible.io/most-accurate-web-analytics"
+            ],
+            "reason": "Crawl resource limit reached"
+          },
+          {
+            "url": "https://plausible.io/docs/delete-site-data",
+            "foundOn": [
+              "https://plausible.io/contact"
+            ],
+            "reason": "Crawl resource limit reached"
+          }
+        ]
+      },
+      "headings": {
+        "name": "Heading Structure",
+        "score": 10,
+        "status": "FAIL",
+        "totalPages": 30,
+        "passedPages": 3,
+        "failedPages": 27,
+        "results": [
+          {
+            "url": "https://plausible.io/",
+            "h1Count": 1,
+            "h1Texts": [
+              "Easy to use and privacy-friendly  Google Analytics alternative"
+            ],
+            "totalHeadings": 21,
+            "passed": false,
+            "issues": [
+              "First heading is not H1"
+            ]
+          },
+          {
+            "url": "https://plausible.io/simple-web-analytics",
+            "h1Count": 1,
+            "h1Texts": [
+              "Simple web analytics for people who just want the numbers"
+            ],
+            "totalHeadings": 14,
+            "passed": false,
+            "issues": [
+              "First heading is not H1"
+            ]
+          },
+          {
+            "url": "https://plausible.io/lightweight-web-analytics",
+            "h1Count": 1,
+            "h1Texts": [
+              "Lightweight web analytics built for fast-loading websites"
+            ],
+            "totalHeadings": 17,
+            "passed": false,
+            "issues": [
+              "First heading is not H1"
+            ]
+          },
+          {
+            "url": "https://plausible.io/privacy-focused-web-analytics",
+            "h1Count": 1,
+            "h1Texts": [
+              "Privacy-focused web analytics: no cookies, no personal data, no consent banner"
+            ],
+            "totalHeadings": 21,
+            "passed": false,
+            "issues": [
+              "First heading is not H1"
+            ]
+          },
+          {
+            "url": "https://plausible.io/open-source-website-analytics",
+            "h1Count": 1,
+            "h1Texts": [
+              "Open source Google Analytics alternative"
+            ],
+            "totalHeadings": 18,
+            "passed": false,
+            "issues": [
+              "First heading is not H1"
+            ]
+          },
+          {
+            "url": "https://plausible.io/eu-hosted-web-analytics",
+            "h1Count": 1,
+            "h1Texts": [
+              "EU-hosted web analytics with no data transfers outside Europe"
+            ],
+            "totalHeadings": 17,
+            "passed": false,
+            "issues": [
+              "First heading is not H1"
+            ]
+          },
+          {
+            "url": "https://plausible.io/for-ecommerce",
+            "h1Count": 1,
+            "h1Texts": [
+              "Web analytics for ecommerce: simple, accurate and privacy-friendly"
+            ],
+            "totalHeadings": 28,
+            "passed": false,
+            "issues": [
+              "First heading is not H1"
+            ]
+          },
+          {
+            "url": "https://plausible.io/for-saas",
+            "h1Count": 1,
+            "h1Texts": [
+              "Web analytics for SaaS: track signups, activation and growth"
+            ],
+            "totalHeadings": 30,
+            "passed": false,
+            "issues": [
+              "First heading is not H1"
+            ]
+          },
+          {
+            "url": "https://plausible.io/for-freelancers-agencies",
+            "h1Count": 1,
+            "h1Texts": [
+              "Google Analytics alternative for agencies and their clients"
+            ],
+            "totalHeadings": 19,
+            "passed": false,
+            "issues": [
+              "First heading is not H1"
+            ]
+          },
+          {
+            "url": "https://plausible.io/for-bloggers-creators",
+            "h1Count": 1,
+            "h1Texts": [
+              "Content analytics for publishers and content creators"
+            ],
+            "totalHeadings": 28,
+            "passed": false,
+            "issues": [
+              "First heading is not H1"
+            ]
+          },
+          {
+            "url": "https://plausible.io/for-public-sector",
+            "h1Count": 1,
+            "h1Texts": [
+              "Privacy-first web analytics for the public sector"
+            ],
+            "totalHeadings": 17,
+            "passed": false,
+            "issues": [
+              "First heading is not H1"
+            ]
+          },
+          {
+            "url": "https://plausible.io/white-label-web-analytics",
+            "h1Count": 1,
+            "h1Texts": [
+              "White label web analytics for SaaS platforms and website builders"
+            ],
+            "totalHeadings": 24,
+            "passed": false,
+            "issues": [
+              "First heading is not H1"
+            ]
+          },
+          {
+            "url": "https://plausible.io/enterprise-web-analytics",
+            "h1Count": 1,
+            "h1Texts": [
+              "Enterprise web analytics without the compliance headaches"
+            ],
+            "totalHeadings": 24,
+            "passed": false,
+            "issues": [
+              "First heading is not H1"
+            ]
+          },
+          {
+            "url": "https://plausible.io/vs-google-analytics",
+            "h1Count": 1,
+            "h1Texts": [
+              "Plausible vs GA4: a simpler Google Analytics 4 alternative"
+            ],
+            "totalHeadings": 21,
+            "passed": false,
+            "issues": [
+              "First heading is not H1"
+            ]
+          },
+          {
+            "url": "https://plausible.io/migrate-from-google-analytics",
+            "h1Count": 1,
+            "h1Texts": [
+              "How to migrate from Google Analytics to Plausible"
+            ],
+            "totalHeadings": 19,
+            "passed": false,
+            "issues": [
+              "First heading is not H1"
+            ]
+          },
+          {
+            "url": "https://plausible.io/vs-matomo",
+            "h1Count": 1,
+            "h1Texts": [
+              "Plausible vs Matomo: A simple, privacy-first alternative"
+            ],
+            "totalHeadings": 18,
+            "passed": false,
+            "issues": [
+              "First heading is not H1"
+            ]
+          },
+          {
+            "url": "https://plausible.io/vs-cloudflare-web-analytics",
+            "h1Count": 1,
+            "h1Texts": [
+              "Cloudflare Web Analytics vs Plausible: A dedicated tool vs a side feature"
+            ],
+            "totalHeadings": 21,
+            "passed": false,
+            "issues": [
+              "First heading is not H1"
+            ]
+          },
+          {
+            "url": "https://plausible.io/docs",
+            "h1Count": 1,
+            "h1Texts": [
+              "Plausible Analytics documentation"
+            ],
+            "totalHeadings": 14,
+            "passed": false,
+            "issues": [
+              "Heading level skipped from H1 to H3",
+              "Heading level skipped from H2 to H4"
+            ]
+          },
+          {
+            "url": "https://plausible.io/blog",
+            "h1Count": 1,
+            "h1Texts": [
+              "The Plausible Blog"
+            ],
+            "totalHeadings": 124,
+            "passed": false,
+            "issues": [
+              "First heading is not H1",
+              "Heading level skipped from H2 to H4"
+            ]
+          },
+          {
+            "url": "https://plausible.io/tools",
+            "h1Count": 1,
+            "h1Texts": [
+              "Free tools and calculators"
+            ],
+            "totalHeadings": 13,
+            "passed": false,
+            "issues": [
+              "First heading is not H1"
+            ]
+          },
+          {
+            "url": "https://plausible.io/changelog",
+            "h1Count": 1,
+            "h1Texts": [
+              "What's new in Plausible Analytics"
+            ],
+            "totalHeadings": 100,
+            "passed": false,
+            "issues": [
+              "First heading is not H1",
+              "Heading level skipped from H2 to H4"
+            ]
+          },
+          {
+            "url": "https://plausible.io/login",
+            "h1Count": 1,
+            "h1Texts": [
+              "Sign in to your account"
+            ],
+            "totalHeadings": 1,
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/register",
+            "h1Count": 1,
+            "h1Texts": [
+              "Start your 30-day free trial"
+            ],
+            "totalHeadings": 1,
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/login?return_to=%2Fsites",
+            "h1Count": 1,
+            "h1Texts": [
+              "Sign in to your account"
+            ],
+            "totalHeadings": 1,
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/plausible.io",
+            "h1Count": 0,
+            "h1Texts": [],
+            "totalHeadings": 6,
+            "passed": false,
+            "issues": [
+              "Missing H1 heading",
+              "First heading is not H1",
+              "Heading level skipped from H2 to H4"
+            ]
+          },
+          {
+            "url": "https://plausible.io/about",
+            "h1Count": 1,
+            "h1Texts": [
+              "About"
+            ],
+            "totalHeadings": 14,
+            "passed": false,
+            "issues": [
+              "First heading is not H1",
+              "Heading level skipped from H2 to H4"
+            ]
+          },
+          {
+            "url": "https://plausible.io/contact",
+            "h1Count": 1,
+            "h1Texts": [
+              "Contact us"
+            ],
+            "totalHeadings": 17,
+            "passed": false,
+            "issues": [
+              "First heading is not H1"
+            ]
+          },
+          {
+            "url": "https://plausible.io/cookieless-web-analytics",
+            "h1Count": 1,
+            "h1Texts": [
+              "Cookieless web analytics: accurate data without the consent banner"
+            ],
+            "totalHeadings": 17,
+            "passed": false,
+            "issues": [
+              "First heading is not H1"
+            ]
+          },
+          {
+            "url": "https://plausible.io/features",
+            "h1Count": 1,
+            "h1Texts": [
+              "What you can do with Plausible"
+            ],
+            "totalHeadings": 16,
+            "passed": false,
+            "issues": [
+              "First heading is not H1"
+            ]
+          },
+          {
+            "url": "https://plausible.io/most-accurate-web-analytics",
+            "h1Count": 1,
+            "h1Texts": [
+              "Plausible: The more accurate alternative to Google Analytics"
+            ],
+            "totalHeadings": 24,
+            "passed": false,
+            "issues": [
+              "First heading is not H1"
+            ]
+          }
+        ]
+      },
+      "imageAlt": {
+        "name": "Image Alternative Text",
+        "score": 62.40601503759399,
+        "status": "FAIL",
+        "totalImages": 133,
+        "validImages": 83,
+        "decorativeImages": 0,
+        "imagesNeedingReview": 50,
+        "results": [
+          {
+            "url": "https://plausible.io/",
+            "totalImages": 10,
+            "validImages": 8,
+            "decorativeImages": 0,
+            "imagesNeedingReview": 2,
+            "score": 80,
+            "status": "FAIL",
+            "issues": [
+              {
+                "src": "/assets/images/icon/plausible_logo.svg",
+                "reason": "Empty alt text requires review"
+              },
+              {
+                "src": "/assets/images/icon/plausible_logo_dark.svg",
+                "reason": "Missing alt attribute"
+              }
+            ]
+          },
+          {
+            "url": "https://plausible.io/simple-web-analytics",
+            "totalImages": 4,
+            "validImages": 2,
+            "decorativeImages": 0,
+            "imagesNeedingReview": 2,
+            "score": 50,
+            "status": "FAIL",
+            "issues": [
+              {
+                "src": "/assets/images/icon/plausible_logo.svg",
+                "reason": "Empty alt text requires review"
+              },
+              {
+                "src": "/assets/images/icon/plausible_logo_dark.svg",
+                "reason": "Missing alt attribute"
+              }
+            ]
+          },
+          {
+            "url": "https://plausible.io/lightweight-web-analytics",
+            "totalImages": 4,
+            "validImages": 2,
+            "decorativeImages": 0,
+            "imagesNeedingReview": 2,
+            "score": 50,
+            "status": "FAIL",
+            "issues": [
+              {
+                "src": "/assets/images/icon/plausible_logo.svg",
+                "reason": "Empty alt text requires review"
+              },
+              {
+                "src": "/assets/images/icon/plausible_logo_dark.svg",
+                "reason": "Missing alt attribute"
+              }
+            ]
+          },
+          {
+            "url": "https://plausible.io/privacy-focused-web-analytics",
+            "totalImages": 4,
+            "validImages": 2,
+            "decorativeImages": 0,
+            "imagesNeedingReview": 2,
+            "score": 50,
+            "status": "FAIL",
+            "issues": [
+              {
+                "src": "/assets/images/icon/plausible_logo.svg",
+                "reason": "Empty alt text requires review"
+              },
+              {
+                "src": "/assets/images/icon/plausible_logo_dark.svg",
+                "reason": "Missing alt attribute"
+              }
+            ]
+          },
+          {
+            "url": "https://plausible.io/open-source-website-analytics",
+            "totalImages": 4,
+            "validImages": 2,
+            "decorativeImages": 0,
+            "imagesNeedingReview": 2,
+            "score": 50,
+            "status": "FAIL",
+            "issues": [
+              {
+                "src": "/assets/images/icon/plausible_logo.svg",
+                "reason": "Empty alt text requires review"
+              },
+              {
+                "src": "/assets/images/icon/plausible_logo_dark.svg",
+                "reason": "Missing alt attribute"
+              }
+            ]
+          },
+          {
+            "url": "https://plausible.io/eu-hosted-web-analytics",
+            "totalImages": 4,
+            "validImages": 2,
+            "decorativeImages": 0,
+            "imagesNeedingReview": 2,
+            "score": 50,
+            "status": "FAIL",
+            "issues": [
+              {
+                "src": "/assets/images/icon/plausible_logo.svg",
+                "reason": "Empty alt text requires review"
+              },
+              {
+                "src": "/assets/images/icon/plausible_logo_dark.svg",
+                "reason": "Missing alt attribute"
+              }
+            ]
+          },
+          {
+            "url": "https://plausible.io/for-ecommerce",
+            "totalImages": 5,
+            "validImages": 3,
+            "decorativeImages": 0,
+            "imagesNeedingReview": 2,
+            "score": 60,
+            "status": "FAIL",
+            "issues": [
+              {
+                "src": "/assets/images/icon/plausible_logo.svg",
+                "reason": "Empty alt text requires review"
+              },
+              {
+                "src": "/assets/images/icon/plausible_logo_dark.svg",
+                "reason": "Missing alt attribute"
+              }
+            ]
+          },
+          {
+            "url": "https://plausible.io/for-saas",
+            "totalImages": 4,
+            "validImages": 2,
+            "decorativeImages": 0,
+            "imagesNeedingReview": 2,
+            "score": 50,
+            "status": "FAIL",
+            "issues": [
+              {
+                "src": "/assets/images/icon/plausible_logo.svg",
+                "reason": "Empty alt text requires review"
+              },
+              {
+                "src": "/assets/images/icon/plausible_logo_dark.svg",
+                "reason": "Missing alt attribute"
+              }
+            ]
+          },
+          {
+            "url": "https://plausible.io/for-freelancers-agencies",
+            "totalImages": 6,
+            "validImages": 4,
+            "decorativeImages": 0,
+            "imagesNeedingReview": 2,
+            "score": 66.66666666666666,
+            "status": "FAIL",
+            "issues": [
+              {
+                "src": "/assets/images/icon/plausible_logo.svg",
+                "reason": "Empty alt text requires review"
+              },
+              {
+                "src": "/assets/images/icon/plausible_logo_dark.svg",
+                "reason": "Missing alt attribute"
+              }
+            ]
+          },
+          {
+            "url": "https://plausible.io/for-bloggers-creators",
+            "totalImages": 6,
+            "validImages": 4,
+            "decorativeImages": 0,
+            "imagesNeedingReview": 2,
+            "score": 66.66666666666666,
+            "status": "FAIL",
+            "issues": [
+              {
+                "src": "/assets/images/icon/plausible_logo.svg",
+                "reason": "Empty alt text requires review"
+              },
+              {
+                "src": "/assets/images/icon/plausible_logo_dark.svg",
+                "reason": "Missing alt attribute"
+              }
+            ]
+          },
+          {
+            "url": "https://plausible.io/for-public-sector",
+            "totalImages": 4,
+            "validImages": 2,
+            "decorativeImages": 0,
+            "imagesNeedingReview": 2,
+            "score": 50,
+            "status": "FAIL",
+            "issues": [
+              {
+                "src": "/assets/images/icon/plausible_logo.svg",
+                "reason": "Empty alt text requires review"
+              },
+              {
+                "src": "/assets/images/icon/plausible_logo_dark.svg",
+                "reason": "Missing alt attribute"
+              }
+            ]
+          },
+          {
+            "url": "https://plausible.io/white-label-web-analytics",
+            "totalImages": 4,
+            "validImages": 2,
+            "decorativeImages": 0,
+            "imagesNeedingReview": 2,
+            "score": 50,
+            "status": "FAIL",
+            "issues": [
+              {
+                "src": "/assets/images/icon/plausible_logo.svg",
+                "reason": "Empty alt text requires review"
+              },
+              {
+                "src": "/assets/images/icon/plausible_logo_dark.svg",
+                "reason": "Missing alt attribute"
+              }
+            ]
+          },
+          {
+            "url": "https://plausible.io/enterprise-web-analytics",
+            "totalImages": 4,
+            "validImages": 2,
+            "decorativeImages": 0,
+            "imagesNeedingReview": 2,
+            "score": 50,
+            "status": "FAIL",
+            "issues": [
+              {
+                "src": "/assets/images/icon/plausible_logo.svg",
+                "reason": "Empty alt text requires review"
+              },
+              {
+                "src": "/assets/images/icon/plausible_logo_dark.svg",
+                "reason": "Missing alt attribute"
+              }
+            ]
+          },
+          {
+            "url": "https://plausible.io/vs-google-analytics",
+            "totalImages": 4,
+            "validImages": 2,
+            "decorativeImages": 0,
+            "imagesNeedingReview": 2,
+            "score": 50,
+            "status": "FAIL",
+            "issues": [
+              {
+                "src": "/assets/images/icon/plausible_logo.svg",
+                "reason": "Empty alt text requires review"
+              },
+              {
+                "src": "/assets/images/icon/plausible_logo_dark.svg",
+                "reason": "Missing alt attribute"
+              }
+            ]
+          },
+          {
+            "url": "https://plausible.io/migrate-from-google-analytics",
+            "totalImages": 4,
+            "validImages": 2,
+            "decorativeImages": 0,
+            "imagesNeedingReview": 2,
+            "score": 50,
+            "status": "FAIL",
+            "issues": [
+              {
+                "src": "/assets/images/icon/plausible_logo.svg",
+                "reason": "Empty alt text requires review"
+              },
+              {
+                "src": "/assets/images/icon/plausible_logo_dark.svg",
+                "reason": "Missing alt attribute"
+              }
+            ]
+          },
+          {
+            "url": "https://plausible.io/vs-matomo",
+            "totalImages": 4,
+            "validImages": 2,
+            "decorativeImages": 0,
+            "imagesNeedingReview": 2,
+            "score": 50,
+            "status": "FAIL",
+            "issues": [
+              {
+                "src": "/assets/images/icon/plausible_logo.svg",
+                "reason": "Empty alt text requires review"
+              },
+              {
+                "src": "/assets/images/icon/plausible_logo_dark.svg",
+                "reason": "Missing alt attribute"
+              }
+            ]
+          },
+          {
+            "url": "https://plausible.io/vs-cloudflare-web-analytics",
+            "totalImages": 4,
+            "validImages": 2,
+            "decorativeImages": 0,
+            "imagesNeedingReview": 2,
+            "score": 50,
+            "status": "FAIL",
+            "issues": [
+              {
+                "src": "/assets/images/icon/plausible_logo.svg",
+                "reason": "Empty alt text requires review"
+              },
+              {
+                "src": "/assets/images/icon/plausible_logo_dark.svg",
+                "reason": "Missing alt attribute"
+              }
+            ]
+          },
+          {
+            "url": "https://plausible.io/docs",
+            "totalImages": 3,
+            "validImages": 3,
+            "decorativeImages": 0,
+            "imagesNeedingReview": 0,
+            "score": 100,
+            "status": "PASS",
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/blog",
+            "totalImages": 3,
+            "validImages": 1,
+            "decorativeImages": 0,
+            "imagesNeedingReview": 2,
+            "score": 33.33333333333333,
+            "status": "FAIL",
+            "issues": [
+              {
+                "src": "/assets/images/icon/plausible_logo.svg",
+                "reason": "Empty alt text requires review"
+              },
+              {
+                "src": "/assets/images/icon/plausible_logo_dark.svg",
+                "reason": "Missing alt attribute"
+              }
+            ]
+          },
+          {
+            "url": "https://plausible.io/tools",
+            "totalImages": 3,
+            "validImages": 1,
+            "decorativeImages": 0,
+            "imagesNeedingReview": 2,
+            "score": 33.33333333333333,
+            "status": "FAIL",
+            "issues": [
+              {
+                "src": "/assets/images/icon/plausible_logo.svg",
+                "reason": "Empty alt text requires review"
+              },
+              {
+                "src": "/assets/images/icon/plausible_logo_dark.svg",
+                "reason": "Missing alt attribute"
+              }
+            ]
+          },
+          {
+            "url": "https://plausible.io/changelog",
+            "totalImages": 14,
+            "validImages": 12,
+            "decorativeImages": 0,
+            "imagesNeedingReview": 2,
+            "score": 85.71428571428571,
+            "status": "FAIL",
+            "issues": [
+              {
+                "src": "/assets/images/icon/plausible_logo.svg",
+                "reason": "Empty alt text requires review"
+              },
+              {
+                "src": "/assets/images/icon/plausible_logo_dark.svg",
+                "reason": "Missing alt attribute"
+              }
+            ]
+          },
+          {
+            "url": "https://plausible.io/login",
+            "totalImages": 2,
+            "validImages": 2,
+            "decorativeImages": 0,
+            "imagesNeedingReview": 0,
+            "score": 100,
+            "status": "PASS",
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/register",
+            "totalImages": 2,
+            "validImages": 2,
+            "decorativeImages": 0,
+            "imagesNeedingReview": 0,
+            "score": 100,
+            "status": "PASS",
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/login?return_to=%2Fsites",
+            "totalImages": 2,
+            "validImages": 2,
+            "decorativeImages": 0,
+            "imagesNeedingReview": 0,
+            "score": 100,
+            "status": "PASS",
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/plausible.io",
+            "totalImages": 3,
+            "validImages": 3,
+            "decorativeImages": 0,
+            "imagesNeedingReview": 0,
+            "score": 100,
+            "status": "PASS",
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/about",
+            "totalImages": 4,
+            "validImages": 2,
+            "decorativeImages": 0,
+            "imagesNeedingReview": 2,
+            "score": 50,
+            "status": "FAIL",
+            "issues": [
+              {
+                "src": "/assets/images/icon/plausible_logo.svg",
+                "reason": "Empty alt text requires review"
+              },
+              {
+                "src": "/assets/images/icon/plausible_logo_dark.svg",
+                "reason": "Missing alt attribute"
+              }
+            ]
+          },
+          {
+            "url": "https://plausible.io/contact",
+            "totalImages": 3,
+            "validImages": 1,
+            "decorativeImages": 0,
+            "imagesNeedingReview": 2,
+            "score": 33.33333333333333,
+            "status": "FAIL",
+            "issues": [
+              {
+                "src": "/assets/images/icon/plausible_logo.svg",
+                "reason": "Empty alt text requires review"
+              },
+              {
+                "src": "/assets/images/icon/plausible_logo_dark.svg",
+                "reason": "Missing alt attribute"
+              }
+            ]
+          },
+          {
+            "url": "https://plausible.io/cookieless-web-analytics",
+            "totalImages": 4,
+            "validImages": 2,
+            "decorativeImages": 0,
+            "imagesNeedingReview": 2,
+            "score": 50,
+            "status": "FAIL",
+            "issues": [
+              {
+                "src": "/assets/images/icon/plausible_logo.svg",
+                "reason": "Empty alt text requires review"
+              },
+              {
+                "src": "/assets/images/icon/plausible_logo_dark.svg",
+                "reason": "Missing alt attribute"
+              }
+            ]
+          },
+          {
+            "url": "https://plausible.io/features",
+            "totalImages": 7,
+            "validImages": 5,
+            "decorativeImages": 0,
+            "imagesNeedingReview": 2,
+            "score": 71.42857142857143,
+            "status": "FAIL",
+            "issues": [
+              {
+                "src": "/assets/images/icon/plausible_logo.svg",
+                "reason": "Empty alt text requires review"
+              },
+              {
+                "src": "/assets/images/icon/plausible_logo_dark.svg",
+                "reason": "Missing alt attribute"
+              }
+            ]
+          },
+          {
+            "url": "https://plausible.io/most-accurate-web-analytics",
+            "totalImages": 4,
+            "validImages": 2,
+            "decorativeImages": 0,
+            "imagesNeedingReview": 2,
+            "score": 50,
+            "status": "FAIL",
+            "issues": [
+              {
+                "src": "/assets/images/icon/plausible_logo.svg",
+                "reason": "Empty alt text requires review"
+              },
+              {
+                "src": "/assets/images/icon/plausible_logo_dark.svg",
+                "reason": "Missing alt attribute"
+              }
+            ]
+          }
+        ]
+      },
+      "structuredData": {
+        "name": "Structured Data",
+        "score": 86.66666666666667,
+        "status": "FAIL",
+        "totalPages": 30,
+        "passedPages": 26,
+        "failedPages": 4,
+        "results": [
+          {
+            "url": "https://plausible.io/",
+            "scriptCount": 2,
+            "invalidScripts": 0,
+            "schemaTypes": [
+              "WebSite",
+              "Organization"
+            ],
+            "relevantTypes": [
+              "WebSite",
+              "Organization"
+            ],
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/simple-web-analytics",
+            "scriptCount": 1,
+            "invalidScripts": 0,
+            "schemaTypes": [
+              "BlogPosting"
+            ],
+            "relevantTypes": [
+              "BlogPosting"
+            ],
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/lightweight-web-analytics",
+            "scriptCount": 1,
+            "invalidScripts": 0,
+            "schemaTypes": [
+              "BlogPosting"
+            ],
+            "relevantTypes": [
+              "BlogPosting"
+            ],
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/privacy-focused-web-analytics",
+            "scriptCount": 1,
+            "invalidScripts": 0,
+            "schemaTypes": [
+              "BlogPosting"
+            ],
+            "relevantTypes": [
+              "BlogPosting"
+            ],
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/open-source-website-analytics",
+            "scriptCount": 1,
+            "invalidScripts": 0,
+            "schemaTypes": [
+              "BlogPosting"
+            ],
+            "relevantTypes": [
+              "BlogPosting"
+            ],
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/eu-hosted-web-analytics",
+            "scriptCount": 1,
+            "invalidScripts": 0,
+            "schemaTypes": [
+              "BlogPosting"
+            ],
+            "relevantTypes": [
+              "BlogPosting"
+            ],
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/for-ecommerce",
+            "scriptCount": 1,
+            "invalidScripts": 0,
+            "schemaTypes": [
+              "BlogPosting"
+            ],
+            "relevantTypes": [
+              "BlogPosting"
+            ],
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/for-saas",
+            "scriptCount": 1,
+            "invalidScripts": 0,
+            "schemaTypes": [
+              "BlogPosting"
+            ],
+            "relevantTypes": [
+              "BlogPosting"
+            ],
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/for-freelancers-agencies",
+            "scriptCount": 1,
+            "invalidScripts": 0,
+            "schemaTypes": [
+              "BlogPosting"
+            ],
+            "relevantTypes": [
+              "BlogPosting"
+            ],
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/for-bloggers-creators",
+            "scriptCount": 1,
+            "invalidScripts": 0,
+            "schemaTypes": [
+              "BlogPosting"
+            ],
+            "relevantTypes": [
+              "BlogPosting"
+            ],
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/for-public-sector",
+            "scriptCount": 1,
+            "invalidScripts": 0,
+            "schemaTypes": [
+              "BlogPosting"
+            ],
+            "relevantTypes": [
+              "BlogPosting"
+            ],
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/white-label-web-analytics",
+            "scriptCount": 2,
+            "invalidScripts": 0,
+            "schemaTypes": [
+              "BlogPosting",
+              "FAQPage"
+            ],
+            "relevantTypes": [
+              "BlogPosting",
+              "FAQPage"
+            ],
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/enterprise-web-analytics",
+            "scriptCount": 1,
+            "invalidScripts": 0,
+            "schemaTypes": [
+              "BlogPosting"
+            ],
+            "relevantTypes": [
+              "BlogPosting"
+            ],
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/vs-google-analytics",
+            "scriptCount": 1,
+            "invalidScripts": 0,
+            "schemaTypes": [
+              "BlogPosting"
+            ],
+            "relevantTypes": [
+              "BlogPosting"
+            ],
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/migrate-from-google-analytics",
+            "scriptCount": 1,
+            "invalidScripts": 0,
+            "schemaTypes": [
+              "BlogPosting"
+            ],
+            "relevantTypes": [
+              "BlogPosting"
+            ],
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/vs-matomo",
+            "scriptCount": 1,
+            "invalidScripts": 0,
+            "schemaTypes": [
+              "BlogPosting"
+            ],
+            "relevantTypes": [
+              "BlogPosting"
+            ],
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/vs-cloudflare-web-analytics",
+            "scriptCount": 1,
+            "invalidScripts": 0,
+            "schemaTypes": [
+              "BlogPosting"
+            ],
+            "relevantTypes": [
+              "BlogPosting"
+            ],
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/docs",
+            "scriptCount": 1,
+            "invalidScripts": 0,
+            "schemaTypes": [
+              "BreadcrumbList"
+            ],
+            "relevantTypes": [
+              "BreadcrumbList"
+            ],
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/blog",
+            "scriptCount": 1,
+            "invalidScripts": 0,
+            "schemaTypes": [
+              "WebPage"
+            ],
+            "relevantTypes": [
+              "WebPage"
+            ],
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/tools",
+            "scriptCount": 1,
+            "invalidScripts": 0,
+            "schemaTypes": [
+              "BlogPosting"
+            ],
+            "relevantTypes": [
+              "BlogPosting"
+            ],
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/changelog",
+            "scriptCount": 1,
+            "invalidScripts": 0,
+            "schemaTypes": [
+              "WebPage"
+            ],
+            "relevantTypes": [
+              "WebPage"
+            ],
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/login",
+            "scriptCount": 0,
+            "invalidScripts": 0,
+            "schemaTypes": [],
+            "relevantTypes": [],
+            "passed": false,
+            "issues": [
+              "No JSON-LD structured data found"
+            ]
+          },
+          {
+            "url": "https://plausible.io/register",
+            "scriptCount": 0,
+            "invalidScripts": 0,
+            "schemaTypes": [],
+            "relevantTypes": [],
+            "passed": false,
+            "issues": [
+              "No JSON-LD structured data found"
+            ]
+          },
+          {
+            "url": "https://plausible.io/login?return_to=%2Fsites",
+            "scriptCount": 0,
+            "invalidScripts": 0,
+            "schemaTypes": [],
+            "relevantTypes": [],
+            "passed": false,
+            "issues": [
+              "No JSON-LD structured data found"
+            ]
+          },
+          {
+            "url": "https://plausible.io/plausible.io",
+            "scriptCount": 0,
+            "invalidScripts": 0,
+            "schemaTypes": [],
+            "relevantTypes": [],
+            "passed": false,
+            "issues": [
+              "No JSON-LD structured data found"
+            ]
+          },
+          {
+            "url": "https://plausible.io/about",
+            "scriptCount": 1,
+            "invalidScripts": 0,
+            "schemaTypes": [
+              "WebPage"
+            ],
+            "relevantTypes": [
+              "WebPage"
+            ],
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/contact",
+            "scriptCount": 1,
+            "invalidScripts": 0,
+            "schemaTypes": [
+              "WebPage"
+            ],
+            "relevantTypes": [
+              "WebPage"
+            ],
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/cookieless-web-analytics",
+            "scriptCount": 1,
+            "invalidScripts": 0,
+            "schemaTypes": [
+              "BlogPosting"
+            ],
+            "relevantTypes": [
+              "BlogPosting"
+            ],
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/features",
+            "scriptCount": 1,
+            "invalidScripts": 0,
+            "schemaTypes": [
+              "BlogPosting"
+            ],
+            "relevantTypes": [
+              "BlogPosting"
+            ],
+            "passed": true,
+            "issues": []
+          },
+          {
+            "url": "https://plausible.io/most-accurate-web-analytics",
+            "scriptCount": 1,
+            "invalidScripts": 0,
+            "schemaTypes": [
+              "BlogPosting"
+            ],
+            "relevantTypes": [
+              "BlogPosting"
+            ],
+            "passed": true,
+            "issues": []
+          }
+        ]
+      }
+    },
+    "warnings": [
+      "Maximum HTML page limit reached",
+      "Some queued pages were not audited",
+      "Some internal links could not be verified",
+      "Broken link score is based only on verified links"
+    ],
+    "ai": {
+      "status": "SUCCESS",
+      "model": "gemini-3.5-flash-lite",
+      "executiveSummary": "The audit for plausible.io shows an overall SEO score of 59.24 with a limited crawl coverage of 10.99 percent out of 273 discovered pages. Confirmed issues span metadata length errors, incorrect heading structures where the first heading is not an H1, missing or empty image alternative text on core pages, and a lack of JSON-LD structured data on specific utility and login URLs. Note that broken link checks remain incomplete due to unverified links.",
+      "recommendations": [
+        {
+          "priority": "HIGH",
+          "metric": "headings",
+          "issue": "First heading is not an H1",
+          "evidence": "Audit findings indicate that the first heading on key pages like https://plausible.io/ and others is not structured as an H1.",
+          "affectedUrls": [
+            "https://plausible.io/",
+            "https://plausible.io/simple-web-analytics",
+            "https://plausible.io/lightweight-web-analytics",
+            "https://plausible.io/privacy-focused-web-analytics",
+            "https://plausible.io/open-source-website-analytics",
+            "https://plausible.io/eu-hosted-web-analytics",
+            "https://plausible.io/for-ecommerce",
+            "https://plausible.io/for-saas",
+            "https://plausible.io/for-freelancers-agencies",
+            "https://plausible.io/for-bloggers-creators"
+          ],
+          "action": "Update the HTML markup across the affected pages to ensure the primary page heading is properly marked up as an H1 element.",
+          "businessImpact": "Improves semantic HTML structure and helps search engine crawlers understand the core topic of each page.",
+          "estimatedEffort": "MEDIUM",
+          "timeline": "Day 1-2"
+        },
+        {
+          "priority": "HIGH",
+          "metric": "metadata",
+          "issue": "Title and Meta Description length issues",
+          "evidence": "Titles exceed 60 characters and several meta descriptions fall outside the 70-160 character bounds across multiple core pages.",
+          "affectedUrls": [
+            "https://plausible.io/",
+            "https://plausible.io/simple-web-analytics",
+            "https://plausible.io/lightweight-web-analytics",
+            "https://plausible.io/privacy-focused-web-analytics",
+            "https://plausible.io/open-source-website-analytics",
+            "https://plausible.io/eu-hosted-web-analytics",
+            "https://plausible.io/for-ecommerce",
+            "https://plausible.io/for-saas",
+            "https://plausible.io/for-freelancers-agencies",
+            "https://plausible.io/for-bloggers-creators"
+          ],
+          "action": "Rewrite page titles to be within 30-60 characters and adjust meta descriptions to fit the 70-160 character range.",
+          "businessImpact": "Prevents search engine truncation of snippets in search results and optimizes click-through rates.",
+          "estimatedEffort": "MEDIUM",
+          "timeline": "Day 2-3"
+        },
+        {
+          "priority": "MEDIUM",
+          "metric": "imageAlt",
+          "issue": "Missing alt attribute and empty alt text requiring review",
+          "evidence": "Images such as /assets/images/icon/plausible_logo.svg have empty alt text and /assets/images/icon/plausible_logo_dark.svg have missing alt attributes.",
+          "affectedUrls": [
+            "https://plausible.io/",
+            "https://plausible.io/simple-web-analytics",
+            "https://plausible.io/lightweight-web-analytics",
+            "https://plausible.io/privacy-focused-web-analytics",
+            "https://plausible.io/open-source-website-analytics",
+            "https://plausible.io/eu-hosted-web-analytics",
+            "https://plausible.io/for-ecommerce",
+            "https://plausible.io/for-saas",
+            "https://plausible.io/for-freelancers-agencies",
+            "https://plausible.io/for-bloggers-creators"
+          ],
+          "action": "Add descriptive alt attributes to logo and graphic elements where relevant, or confirm appropriate decorative handling for empty alt text.",
+          "businessImpact": "Enhances web accessibility for screen readers and improves image context for search engines.",
+          "estimatedEffort": "LOW",
+          "timeline": "Day 4"
+        },
+        {
+          "priority": "LOW",
+          "metric": "structuredData",
+          "issue": "No JSON-LD structured data found",
+          "evidence": "Audit indicates no JSON-LD structured data found on specific login and registration URLs.",
+          "affectedUrls": [
+            "https://plausible.io/login",
+            "https://plausible.io/register",
+            "https://plausible.io/login?return_to=%2Fsites",
+            "https://plausible.io/plausible.io"
+          ],
+          "action": "Review whether structured data is necessary for utility authentication paths and implement appropriate schemas if applicable.",
+          "businessImpact": "Ensures technical completeness for machine-readable context, though impact on login pages is minimal.",
+          "estimatedEffort": "LOW",
+          "timeline": "Day 5"
+        }
+      ]
+    },
+    "executionTimeMs": 100195
+  },
+  "message": "Website audit completed successfully",
+  "success": true
+}
