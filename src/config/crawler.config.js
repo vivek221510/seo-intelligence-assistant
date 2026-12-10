@@ -1,0 +1,21 @@
+const CRAWLER_CONFIG = Object.freeze({
+  MAX_PAGES: 30,
+
+  MAX_DEPTH: 3,
+
+  MAX_REQUESTS: 200,
+
+  REQUEST_TIMEOUT: 8000,
+
+  REQUEST_DELAY: 300,
+
+  MAX_REDIRECTS: 5,
+
+  MAX_RESPONSE_SIZE: 2 * 1024 * 1024,
+
+  MAX_CRAWL_DURATION: 120000,
+
+  USER_AGENT: "SEOIntelligenceAssistant/1.0",
+});
+
+export { CRAWLER_CONFIG };
